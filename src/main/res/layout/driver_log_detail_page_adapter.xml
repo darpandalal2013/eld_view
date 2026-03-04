@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/common_5_dp"
+        android:layout_marginLeft="@dimen/common_5_dp"
+        android:layout_marginRight="@dimen/common_5_dp"
+        android:layout_marginStart="@dimen/common_5_dp"
+        android:layout_marginTop="@dimen/common_5_dp"
+        android:orientation="vertical"
+        android:id="@+id/linearLayout">
+
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:id="@+id/txtCbDataOfLog"
+            style="@style/AppTextLabelStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/common_10_dp"
+            android:layout_marginStart="@dimen/common_10_dp"
+            android:layout_marginTop="@dimen/common_10_dp"
+            android:text="@string/Time"
+            android:textSize="@dimen/h5"
+            app:font_type_face="regular" />
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:id="@+id/txtDateOfLogLocation"
+            style="@style/AppTextLabelStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/common_10_dp"
+            android:layout_marginStart="@dimen/common_10_dp"
+            android:text="Location:"
+            android:textSize="@dimen/h5"
+            app:font_type_face="regular" />
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:id="@+id/txtOdoMeter"
+            style="@style/AppTextLabelStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/common_10_dp"
+            android:layout_marginStart="@dimen/common_10_dp"
+            android:text="Odometer:"
+            android:textSize="@dimen/h5"
+            app:font_type_face="regular" />
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:id="@+id/txtEngineHRS"
+            style="@style/AppTextLabelStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/common_10_dp"
+            android:layout_marginStart="@dimen/common_10_dp"
+            android:text="Engine Hours:"
+            android:textSize="@dimen/h5"
+            app:font_type_face="regular" />
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:id="@+id/eventTypeStatus"
+            style="@style/AppTextLabelStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/common_10_dp"
+            android:layout_marginStart="@dimen/common_10_dp"
+            android:text="Event Type Status:"
+            android:textSize="@dimen/h5"
+            app:font_type_face="regular" />
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:id="@+id/txtErrors"
+            style="@style/AppTextLabelStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/common_10_dp"
+            android:layout_marginStart="@dimen/common_10_dp"
+            android:text="Errors: "
+            android:textSize="@dimen/h5"
+            app:font_type_face="regular"/>
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:id="@+id/txtExemptions"
+            style="@style/AppTextLabelStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/common_10_dp"
+            android:layout_marginStart="@dimen/common_10_dp"
+            android:text="Exemptions:"
+            android:textSize="@dimen/h5"
+            app:font_type_face="regular"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:layout_marginTop="@dimen/common_5_dp"
+            android:background="@color/gray" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/warningSign"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/blank"
+        android:layout_centerVertical="true"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginRight="10dp"/>
+
+</RelativeLayout>
+

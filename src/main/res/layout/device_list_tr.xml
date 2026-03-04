@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:padding="@dimen/activity_horizontal_margin">
+
+    <ImageView
+        android:id="@+id/imgRefreshDevices"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginBottom="@dimen/common_10_dp"
+        android:src="@drawable/ic_refresh" />
+
+    <TextView
+        android:id="@+id/VinNumberTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Vin No.- "
+        android:textSize="20sp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/common_10_dp"/>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/disconnectBtn"
+        android:layout_below="@id/imgRefreshDevices"
+        android:background="@drawable/bg_rectangle"
+        android:padding="@dimen/common_1_dp">
+
+        <TextView
+            android:id="@+id/txtLabelDevices"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/common_10_dp"
+            android:background="@color/red"
+            android:textColor="@color/white"
+            android:text="@string/available_devices"
+            android:textAllCaps="true"
+            android:textSize="@dimen/h4"/>
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:weightSum="1"
+            android:layout_below="@+id/txtLabelDevices">
+
+            <TextView android:id="@+id/title_paired_devices"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/title_paired_devices"
+                android:background="#666"
+                android:textColor="#fff"
+                android:paddingLeft="@dimen/common_10_dp"
+                android:paddingStart="@dimen/common_10_dp"
+                android:paddingRight="@dimen/common_10_dp"
+                android:paddingEnd="@dimen/common_10_dp"/>
+
+            <ListView android:id="@+id/paired_devices"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:stackFromBottom="true"
+                android:layout_weight="0.6"/>
+
+
+
+            <TextView android:id="@+id/title_new_devices"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/title_other_devices"
+                android:visibility="visible"
+                android:background="#666"
+                android:textColor="#fff"
+                android:paddingLeft="@dimen/common_10_dp"
+                android:paddingStart="@dimen/common_10_dp"
+                android:paddingRight="@dimen/common_10_dp"
+                android:paddingEnd="@dimen/common_10_dp"/>
+            <ListView android:id="@+id/new_devices"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:stackFromBottom="true"
+                android:layout_weight="0.4"/>
+
+            <Button android:id="@+id/button_scan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/button_scan"/>
+        </LinearLayout>
+
+
+    </RelativeLayout>
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/disconnectBtn"
+        style="@style/AppThemeButtonStyle"
+        android:layout_width="110dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+     android:layout_centerHorizontal="true"
+        android:layout_margin="@dimen/common_10_dp"
+        android:text="@string/disconnect"
+        app:font_type_face="regular" />
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/proceedBtn"
+        style="@style/AppThemeButtonStyle"
+        android:layout_width="110dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:visibility="gone"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_margin="@dimen/common_10_dp"
+        android:text="@string/proceed"
+        app:font_type_face="regular"/>
+
+</RelativeLayout>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.appbar.AppBarLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/appBarHome"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <FrameLayout
+        android:id="@+id/frmHome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbarHome"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/colorPrimary"
+            app:popupTheme="@style/AppTheme.PopupOverlay" />
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:id="@+id/txtToolbarTitleHome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginEnd="@dimen/common_30_dp"
+            android:layout_marginLeft="@dimen/common_30_dp"
+            android:layout_marginRight="@dimen/common_30_dp"
+            android:layout_marginStart="@dimen/common_30_dp"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:text="asd"
+            android:textColor="@color/black"
+            android:textSize="@dimen/h2"
+            app:font_type_face="regular" />
+
+        <TextView
+            android:id="@+id/bannerButton"
+            android:layout_width="105dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:layout_gravity="center_vertical|end"
+            android:scaleType="fitXY"
+            android:visibility="gone"
+            android:text="Disconnected"/>
+
+        <ImageView
+            android:id="@+id/imgToolbarLogo"
+            android:layout_width="@dimen/common_100_dp"
+            android:layout_height="@dimen/common_45_dp"
+            android:layout_gravity="center"
+            android:scaleType="fitXY"
+            android:src="@drawable/ic_tms_logo"
+            android:visibility="gone" />
+    </FrameLayout>
+
+</com.google.android.material.appbar.AppBarLayout>

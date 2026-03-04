@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:scrollbars="none"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:orientation="vertical"
+            android:padding="@dimen/activity_horizontal_margin">
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtDriverName"
+                style="@style/EditTextLoginStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/driver_name"
+                app:font_type_face="regular" />
+
+            <include layout="@layout/layout_grey_horizontal_line" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtDriver"
+                style="@style/EditTextLoginStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/driver"
+                app:font_type_face="regular" />
+
+            <include layout="@layout/layout_grey_horizontal_line" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/edtTractor"
+                style="@style/EditTextLoginStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Tractor#: Please add a truck"
+                android:textSize="18sp"
+                app:font_type_face="regular"
+                android:drawableRight="@drawable/arrow"
+                android:drawableEnd="@drawable/arrow"/>
+
+            <include layout="@layout/layout_grey_horizontal_line" />
+
+            <!--<the.tms.tms.ui.custom.CustomEditText
+                android:id="@+id/edtTrailer"
+                style="@style/EditTextLoginStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/trailer"
+                app:font_type_face="regular" />-->
+
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/edtTrailer"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                style="@style/EditTextLoginStyle"
+                android:textSize="20sp"
+                android:hint="@string/trailer"
+                android:drawableRight="@drawable/arrow"
+                android:drawableEnd="@drawable/arrow"/>
+
+            <include layout="@layout/layout_grey_horizontal_line" />
+
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtTimeZone"
+                style="@style/EditTextLoginStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/timezone"
+                app:font_type_face="regular" />
+
+            <include layout="@layout/layout_grey_horizontal_line" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/tripNumber"
+                style="@style/EditTextLoginStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Trip#"
+                app:font_type_face="regular"
+                android:visibility="gone"/>
+
+            <!--<include layout="@layout/layout_grey_horizontal_line" />-->
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtVinnumber"
+                style="@style/EditTextLoginStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/vin_number"
+                app:font_type_face="regular" />
+
+            <include layout="@layout/layout_grey_horizontal_line" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtEldId"
+                style="@style/EditTextLoginStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/eld_id"
+                app:font_type_face="regular" />
+
+            <include layout="@layout/layout_grey_horizontal_line" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtDriverCompany"
+                style="@style/EditTextLoginStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/company"
+                app:font_type_face="regular" />
+
+            <include layout="@layout/layout_grey_horizontal_line" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtLicense"
+                style="@style/EditTextLoginStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/licence"
+                app:font_type_face="regular" />
+
+            <include layout="@layout/layout_grey_horizontal_line" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtLicenseState"
+                style="@style/EditTextLoginStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/license_state"
+                app:font_type_face="regular" />
+
+            <include layout="@layout/layout_grey_horizontal_line" />
+
+            <com.the_tms.ui.custom.CustomCheckBox
+                android:id="@+id/cbCoDriver"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/common_10_dp"
+                android:button="@drawable/bg_check_box_simple"
+                android:hint="@string/app_name"
+                android:padding="@dimen/common_10_dp"
+                android:text="@string/check_if_you_have_co_driver"
+                android:textColor="@color/red"
+                android:textSize="@dimen/h4"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/edtCoDriver"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                style="@style/EditTextLoginStyle"
+                android:textSize="20sp"
+                android:hint="@string/co_driver"
+                android:drawableRight="@drawable/arrow"
+                android:drawableEnd="@drawable/arrow"/>
+
+            <include layout="@layout/layout_grey_horizontal_line" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtDriverConfirmDetails"
+                style="@style/AppThemeButtonStyle"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginBottom="@dimen/common_20_dp"
+                android:layout_marginEnd="@dimen/common_30_dp"
+                android:layout_marginLeft="@dimen/common_30_dp"
+                android:layout_marginRight="@dimen/common_30_dp"
+                android:layout_marginStart="@dimen/common_30_dp"
+                android:layout_marginTop="@dimen/common_20_dp"
+                android:text="@string/confirm_details"
+                app:font_type_face="regular" />
+        </LinearLayout>
+    </ScrollView>
+
+    <com.victor.loading.rotate.RotateLoading
+        android:id="@+id/rotateLoading"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        app:loading_width="5dp"
+        app:loading_color="#60CA222C"
+        android:layout_centerInParent="true"/>
+
+</RelativeLayout>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/viewActiveTrips"
+            android:checked="false"
+            android:icon="@mipmap/ic_launcher"
+            android:title="View Active Trips" />
+
+        <item
+            android:id="@+id/ChangeTrailer"
+            android:checked="false"
+            android:icon="@mipmap/ic_launcher"
+            android:title="Change Trailer" />
+
+
+        <item
+            android:id="@+id/CheckUnidentifiedLogs"
+            android:checked="false"
+            android:icon="@mipmap/ic_launcher"
+            android:title="Check Un-Logs" />
+
+        <item
+            android:id="@+id/CheckEditLogs"
+            android:checked="false"
+            android:icon="@mipmap/ic_launcher"
+            android:title="Check Edit Logs" />
+
+
+        <item
+            android:id="@+id/backupData"
+            android:checked="false"
+            android:icon="@mipmap/ic_launcher"
+            android:title="Backup" />
+        <item
+            android:id="@+id/restoreBackup"
+            android:checked="false"
+            android:icon="@mipmap/ic_launcher"
+            android:title="Restore"
+            />
+
+
+        <item
+            android:id="@+id/requestDebug"
+            android:checked="false"
+            android:icon="@mipmap/ic_launcher"
+            android:title="Request Debug"/>
+
+        <item
+            android:id="@+id/updateEldFirmware"
+            android:checked="false"
+            android:icon="@mipmap/ic_launcher"
+            android:title="Update ELD Firmware"/>
+
+        <item
+            android:id="@+id/removeSelectedDeviceChoice"
+            android:checked="false"
+            android:icon="@mipmap/ic_launcher"
+            android:title="Remove ELD device selection"/>
+
+
+        <item
+            android:id="@+id/send_unlogs"
+            android:checked="false"
+            android:icon="@mipmap/ic_launcher"
+            android:title="Send Un-logs"/>
+        <item
+            android:id="@+id/logoutBtn"
+            android:checked="false"
+            android:icon="@mipmap/ic_launcher"
+            android:title="Logout" />
+
+
+
+    </group>
+
+</menu>

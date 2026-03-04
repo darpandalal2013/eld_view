@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/common_80_dp"
+        android:layout_marginLeft="@dimen/common_10_dp"
+        android:layout_marginRight="@dimen/common_10_dp">
+
+        <ImageView
+            android:id="@+id/docThumbnail"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/common_60_dp"
+            android:scaleType="fitCenter"
+            android:layout_gravity="center"
+            android:layout_weight="3.5"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_weight="1"
+            android:layout_gravity="center">
+
+            <TextView
+                android:id="@+id/docType"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:hint="Doc. Type - "
+                android:maxLines="1"
+                android:layout_marginStart="@dimen/common_10_dp"/>
+
+            <TextView
+                android:id="@+id/refNumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:hint="Ref No.- "
+                android:maxLines="1"
+                android:layout_marginStart="@dimen/common_10_dp"/>
+
+            <TextView
+                android:id="@+id/descText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:hint="Desc. - "
+                android:maxLines="1"
+                android:layout_marginStart="@dimen/common_10_dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</RelativeLayout>

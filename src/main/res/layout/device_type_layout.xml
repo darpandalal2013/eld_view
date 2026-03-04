@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_gravity="center"
+    android:layout_height="wrap_content">
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Please select device"
+    android:gravity="center"
+    android:id="@+id/titledilog"
+    android:textSize="18sp"
+    android:layout_marginTop="@dimen/common_5_dp"
+    android:layout_centerHorizontal="true"/>
+
+<LinearLayout
+    android:orientation="horizontal"
+    android:layout_width="wrap_content"
+    android:weightSum="2"
+    android:layout_below="@+id/titledilog"
+    android:layout_height="wrap_content">
+
+
+
+    <ImageButton
+        android:id="@+id/imageView1deviceType"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_weight="1"
+
+        android:scaleType="fitXY"
+        android:layout_margin="@dimen/common_2_dp"
+        android:src="@drawable/devicetype1" />
+
+
+
+
+
+    <ImageButton
+        android:id="@+id/imageView2deviceTYpe"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_weight="1"
+
+        android:scaleType="fitXY"
+        android:layout_margin="@dimen/common_2_dp"
+        android:src="@drawable/devicetype2" />
+
+
+
+</LinearLayout>
+
+</RelativeLayout>

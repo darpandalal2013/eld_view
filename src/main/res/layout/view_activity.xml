@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white"
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+<ScrollView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingLeft="@dimen/common_10_dp"
+    android:paddingTop="@dimen/common_10_dp"
+    android:paddingRight="@dimen/common_10_dp"
+    android:paddingBottom="@dimen/common_10_dp"
+    android:layout_centerHorizontal="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:orientation="vertical">
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/currentTime"
+            android:hint="Time: "
+            android:textSize="21sp"
+            android:textStyle="bold"/>
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/currentLocation"
+            android:hint="Location:"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:layout_marginTop="@dimen/common_10_dp"/>
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/carrierName"
+            android:hint="Carrier Name: "
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:layout_marginTop="@dimen/common_10_dp"/>
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/currentOdoReading"
+            android:hint="Odometer Reading: "
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:layout_marginTop="@dimen/common_10_dp"/>
+
+        <View
+            android:id="@+id/viewHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/gray"
+            android:layout_marginTop="@dimen/common_20_dp"/>
+
+        <com.the_tms.ui.custom.CustomTextView
+            style="@style/GrayThemeButtonStyle"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="Vehicle"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:layout_gravity="center"
+            app:font_type_face="regular"
+            android:layout_marginTop="@dimen/common_20_dp"/>
+
+        <com.github.paolorotolo.expandableheightlistview.ExpandableHeightListView
+            android:id="@+id/listView1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top"
+            android:layout_marginTop="@dimen/common_10_dp"
+            android:divider="@null">
+        </com.github.paolorotolo.expandableheightlistview.ExpandableHeightListView>
+
+        <LinearLayout
+            android:id="@+id/add_remove1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/common_10_dp">
+
+            <ImageView
+                android:layout_width="@dimen/common_40_dp"
+                android:layout_height="@dimen/common_40_dp"
+                android:background="@drawable/add_button"
+                android:layout_marginStart="@dimen/common_20_dp"
+                android:layout_marginLeft="@dimen/common_20_dp"/>
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/add_removeTv1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Add/Remove Unit Defects"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginLeft="@dimen/common_10_dp"
+                android:layout_marginStart="@dimen/common_10_dp"
+                android:layout_marginTop="@dimen/common_10_dp"/>
+
+        </LinearLayout>
+
+        <com.the_tms.ui.custom.CustomTextView
+            style="@style/GrayThemeButtonStyle"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="Trailer"
+            android:gravity="center"
+            android:textSize="20sp"
+            android:layout_gravity="center"
+            app:font_type_face="regular"
+            android:layout_marginTop="@dimen/common_20_dp"/>
+
+        <com.github.paolorotolo.expandableheightlistview.ExpandableHeightListView
+            android:id="@+id/listView2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top"
+            android:layout_marginTop="@dimen/common_10_dp"
+            android:divider="@null"> b
+        </com.github.paolorotolo.expandableheightlistview.ExpandableHeightListView>
+
+        <LinearLayout
+            android:id="@+id/add_remove2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/common_10_dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="@dimen/common_40_dp"
+                android:layout_height="@dimen/common_40_dp"
+                android:layout_marginLeft="@dimen/common_20_dp"
+                android:layout_marginStart="@dimen/common_20_dp"
+                android:background="@drawable/add_button" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/add_removeTv2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/common_10_dp"
+                android:layout_marginTop="@dimen/common_10_dp"
+                android:text="Add/Remove Unit Defects"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <com.the_tms.ui.custom.CustomCheckBox
+            android:id="@+id/txtVehicleConditionCheckBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:text="CONDITION OF THE ABOVE VEHICLE IS SATISFACTORY"
+            android:button="@drawable/bg_check_box_sqare"
+            android:padding="@dimen/common_10_dp"
+            android:textSize="@dimen/h5"
+            android:layout_marginTop="@dimen/common_20_dp"
+            app:font_type_face="regular_bold" />
+
+        <com.the_tms.ui.custom.CustomCheckBox
+            android:id="@+id/defectsCorrectedCheckBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:text="ABOVE DEFECTS CORRECTED"
+            android:button="@drawable/bg_check_box_sqare"
+            android:padding="@dimen/common_10_dp"
+            android:textSize="@dimen/h5"
+            android:layout_marginTop="@dimen/common_10_dp"
+            app:font_type_face="regular_bold" />
+
+        <com.the_tms.ui.custom.CustomCheckBox
+            android:id="@+id/defectsNotCorrectedCheckBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:text="ABOVE DEFECTS NEED NOT BE CORRECTED FORSAFE OPERATIONOF VEHICLE"
+            android:button="@drawable/bg_check_box_sqare"
+            android:padding="@dimen/common_10_dp"
+            android:textSize="@dimen/h5"
+            android:layout_marginTop="@dimen/common_10_dp"
+            app:font_type_face="regular_bold" />
+
+        <com.the_tms.ui.custom.CustomTextView
+            style="@style/AppThemeTextViewStyle"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:gravity="center"
+            android:textSize="20sp"
+            android:background="@drawable/camera_icon"
+            android:layout_gravity="center"
+            app:font_type_face="regular"
+            android:layout_marginTop="@dimen/common_20_dp"
+            android:layout_marginBottom="@dimen/common_10_dp"
+            android:visibility="gone"/>
+
+        <com.the_tms.ui.custom.CustomTextView
+            style="@style/AppThemeTextViewStyle"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:id="@+id/signatureBtn"
+            android:text="Sign"
+            android:gravity="center"
+            android:textSize="20sp"
+            android:layout_gravity="center"
+            app:font_type_face="regular"
+            android:layout_marginTop="@dimen/common_20_dp"/>
+    </LinearLayout>
+
+</ScrollView>
+
+    <com.victor.loading.rotate.RotateLoading
+        android:id="@+id/rotateLoading"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        app:loading_width="5dp"
+        app:loading_color="#60CA222C"
+        android:layout_centerInParent="true"/>
+
+</RelativeLayout>

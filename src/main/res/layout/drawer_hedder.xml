@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="180dp"
+    android:background="@color/colorPrimary"
+    android:orientation="vertical"
+    android:padding="@dimen/activity_horizontal_margin">
+
+    <RelativeLayout
+        android:id="@+id/rlDrawerUserIcon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true">
+
+        <ProgressBar
+            android:id="@+id/progressCenter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:visibility="gone" />
+
+        <com.the_tms.ui.custom.RoundedImageView
+            android:id="@+id/imgDrawerUserIcon"
+            android:layout_width="@dimen/common_80_dp"
+            android:layout_height="@dimen/common_80_dp"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/ic_launcher"
+            app:civ_border_color="@color/red"
+            app:civ_border_width="@dimen/common_5_dp" />
+    </RelativeLayout>
+
+    <com.the_tms.ui.custom.CustomTextView
+        app:font_type_face="regular"
+        android:id="@+id/txtDrawerUserName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginLeft="@dimen/common_10_dp"
+        android:layout_marginStart="@dimen/common_10_dp"
+        android:layout_marginTop="@dimen/common_60_dp"
+        android:layout_toEndOf="@+id/rlDrawerUserIcon"
+        android:layout_toRightOf="@+id/rlDrawerUserIcon"
+        android:text="@string/app_name"
+        android:textColor="@color/red"
+        android:textSize="@dimen/h4" />
+
+    <com.the_tms.ui.custom.CustomTextView
+        app:font_type_face="regular"
+        android:id="@+id/txtDrawerUserEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtDrawerUserName"
+        android:layout_marginLeft="@dimen/common_10_dp"
+        android:layout_marginStart="@dimen/common_10_dp"
+        android:layout_toEndOf="@+id/rlDrawerUserIcon"
+        android:layout_toRightOf="@+id/rlDrawerUserIcon"
+        android:text="devloper@tms.com"
+        android:textColor="@color/red"
+        android:textSize="@dimen/h4" />
+
+
+</RelativeLayout>

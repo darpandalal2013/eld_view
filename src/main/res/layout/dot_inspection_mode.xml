@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="@dimen/activity_horizontal_margin"
+    android:gravity="center"
+    android:layout_gravity="center">
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Inspect logs for previous 7 days + today"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        app:font_type_face="regular"
+        android:layout_gravity="center"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select 'Begin Inspection' and give the device to the officer"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/common_10_dp"/>
+
+    <LinearLayout
+        android:id="@+id/buttonsLinearLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/common_20_dp"
+        android:layout_marginBottom="@dimen/common_20_dp">
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:id="@+id/beginInspection"
+            style="@style/AppThemeButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Begin Inspection"
+            android:textSize="18sp"
+            app:font_type_face="regular"
+            android:layout_gravity="center"
+            android:layout_marginRight="@dimen/common_10_dp"
+            android:layout_weight="1"/>
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:id="@+id/emailPdfBtn"
+            style="@style/AppThemeButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Email PDF"
+            android:textSize="18sp"
+            app:font_type_face="regular"
+            android:layout_marginStart="@dimen/common_10_dp"
+            android:layout_gravity="center"
+            android:layout_weight="1"/>
+
+
+    </LinearLayout>
+
+
+
+    <include layout="@layout/layout_grey_horizontal_line" />
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Inspect logs for previous 7 days + today"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        app:font_type_face="regular"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/common_20_dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Email your logs to the officer if they request a paper copy if they request paper copy of the logs"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/common_10_dp"/>
+
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/sendLogs"
+        style="@style/AppThemeButtonStyle"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/common_20_dp"
+        android:text="Send Logs"
+        android:textSize="18sp"
+        app:font_type_face="regular"
+        android:layout_gravity="center"
+        android:layout_marginBottom="@dimen/common_20_dp"/>
+</LinearLayout>
+
+
+

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="@dimen/activity_horizontal_margin">
+
+    <ImageView
+        android:id="@+id/imgGraph"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_alignParentTop="true"
+        android:background="@drawable/graph_new"
+        android:layout_marginBottom="@dimen/common_10_dp" />
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/txtDisplayError"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/imgGraph"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="@dimen/common_10_dp"
+        android:text="@string/display_error_here"
+        android:textColor="@color/red"
+        android:textSize="@dimen/h2"
+        app:font_type_face="regular" />
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtDisplayError"
+        android:layout_marginTop="@dimen/common_10_dp"
+        android:background="@drawable/bg_rectangle"
+        android:padding="@dimen/common_1_dp">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/logsRv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbarSize="@dimen/common_5_dp"
+            android:scrollbarThumbVertical="@color/red"
+            android:scrollbars="vertical" />
+    </RelativeLayout>
+</RelativeLayout>

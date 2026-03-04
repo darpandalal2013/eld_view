@@ -1,0 +1,76 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="320dp"
+    android:background="#ffffffff">
+
+
+
+    <com.kyanogen.signatureview.SignatureView
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:sign="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/signature_view"
+        sign:enableSignature="true"
+        sign:penSize="3dp"
+        sign:backgroundColor="#ffffff"
+        sign:penColor="#000000"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="10dp">
+
+        <Button
+            android:layout_width="55dp"
+            android:layout_height="40dp"
+            android:id="@+id/clearBtn"
+            android:text="Clear"
+            android:textSize="20sp"
+            android:textColor="#fff"
+            android:background="#33b5e5"
+            android:layout_weight="1"
+            android:textAllCaps="false"
+            android:layout_marginLeft="@dimen/common_15_dp"
+            android:layout_marginStart="@dimen/common_15_dp"
+            android:layout_marginRight="@dimen/common_15_dp"
+            android:layout_marginEnd="@dimen/common_15_dp"/>
+
+        <Button
+            android:layout_width="55dp"
+            android:layout_height="40dp"
+            android:id="@+id/updateBtn"
+            android:text="Update"
+            android:textSize="20sp"
+            android:textColor="#fff"
+            android:background="#33b5e5"
+            android:layout_weight="1"
+            android:textAllCaps="false"
+            android:layout_marginLeft="@dimen/common_15_dp"
+            android:layout_marginStart="@dimen/common_15_dp"
+            android:layout_marginRight="@dimen/common_15_dp"
+            android:layout_marginEnd="@dimen/common_15_dp"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Please sign here with your finger"
+        android:gravity="center"
+        android:textSize="18sp"
+        android:layout_marginTop="@dimen/common_5_dp"
+        android:layout_centerHorizontal="true"/>
+
+    <View
+        android:id="@+id/separator_1"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="5dp"
+        android:background="#e86752"/>
+
+</RelativeLayout>

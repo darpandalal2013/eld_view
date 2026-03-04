@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+    <!--<android.support.v7.widget.CardView-->
+        <!--style="@style/CardViewDefault"-->
+        <!--android:layout_width="match_parent"-->
+        <!--android:layout_height="wrap_content"-->
+        <!--&gt;-->
+
+        <!--<LinearLayout-->
+            <!--android:layout_width="match_parent"-->
+            <!--android:layout_height="wrap_content"-->
+            <!--android:orientation="vertical">-->
+
+
+            <!--<TableLayout-->
+                <!--android:layout_width="match_parent"-->
+                <!--android:layout_height="wrap_content">-->
+
+                <!--<TableRow-->
+                    <!--android:layout_width="match_parent"-->
+                    <!--android:layout_height="wrap_content"-->
+                    <!--android:padding="@dimen/small_margin">-->
+
+                    <!--<LinearLayout-->
+                        <!--android:layout_width="0dp"-->
+                        <!--android:layout_height="wrap_content"-->
+                        <!--android:layout_weight="1"-->
+                        <!--android:orientation="horizontal"-->
+                        <!--android:weightSum="1">-->
+
+                        <!--<TextView-->
+                            <!--android:id="@+id/fromHeader"-->
+                            <!--style="@style/Base.TextAppearance.AppCompat.Subhead"-->
+                            <!--android:layout_width="0dp"-->
+                            <!--android:layout_height="wrap_content"-->
+                            <!--android:layout_weight="0.4"-->
+                            <!--android:text="fromstn" />-->
+
+                        <!--<TextView-->
+                            <!--android:id="@+id/fromStationValue"-->
+                            <!--style="@style/Base.TextAppearance.AppCompat.Subhead"-->
+                            <!--android:layout_width="0dp"-->
+                            <!--android:layout_height="wrap_content"-->
+                            <!--android:layout_weight="0.6"-->
+                            <!--android:text="Krmaeta" />-->
+                    <!--</LinearLayout>-->
+
+
+                <!--</TableRow>-->
+
+
+                <!--<TableRow-->
+                    <!--android:layout_width="match_parent"-->
+                    <!--android:layout_height="wrap_content"-->
+                    <!--android:padding="@dimen/small_margin">-->
+
+                    <!--<LinearLayout-->
+                        <!--android:layout_width="0dp"-->
+                        <!--android:layout_height="wrap_content"-->
+                        <!--android:layout_weight="1"-->
+                        <!--android:orientation="horizontal"-->
+                        <!--android:weightSum="1">-->
+
+                        <!--<TextView-->
+                            <!--android:id="@+id/toHeader"-->
+                            <!--style="@style/Base.TextAppearance.AppCompat.Subhead"-->
+                            <!--android:layout_width="0dp"-->
+                            <!--android:layout_height="wrap_content"-->
+                            <!--android:layout_weight="0.4"-->
+                            <!--android:text="@string/tostn" />-->
+
+                        <!--<TextView-->
+                            <!--android:id="@+id/toStationValue"-->
+                            <!--style="@style/Base.TextAppearance.AppCompat.Subhead"-->
+                            <!--android:layout_width="0dp"-->
+                            <!--android:layout_height="wrap_content"-->
+                            <!--android:layout_weight="0.6"-->
+                            <!--android:text="Jawahar nagar" />-->
+                    <!--</LinearLayout>-->
+
+
+                <!--</TableRow>-->
+
+                <!--<TableRow-->
+                    <!--android:layout_width="match_parent"-->
+                    <!--android:layout_height="wrap_content"-->
+                    <!--android:padding="@dimen/small_margin">-->
+
+                    <!--<LinearLayout-->
+                        <!--android:layout_width="0dp"-->
+                        <!--android:layout_height="wrap_content"-->
+                        <!--android:layout_weight="1"-->
+                        <!--android:orientation="horizontal"-->
+                        <!--android:weightSum="1">-->
+
+                        <!--<TextView-->
+                            <!--android:id="@+id/IssueTimeHeader"-->
+                            <!--style="@style/Base.TextAppearance.AppCompat.Subhead"-->
+                            <!--android:layout_width="0dp"-->
+                            <!--android:layout_height="wrap_content"-->
+                            <!--android:layout_weight="0.4"-->
+                            <!--android:text="@string/issueTime" />-->
+
+                        <!--<TextView-->
+                            <!--android:id="@+id/IssueTimeValue"-->
+                            <!--style="@style/Base.TextAppearance.AppCompat.Subhead"-->
+                            <!--android:layout_width="0dp"-->
+                            <!--android:layout_height="wrap_content"-->
+                            <!--android:layout_weight="0.6"-->
+                            <!--android:text="2.33 PM Jan 28" />-->
+                    <!--</LinearLayout>-->
+                <!--</TableRow>-->
+
+                <!--<TableRow-->
+                    <!--android:layout_width="match_parent"-->
+                    <!--android:layout_height="wrap_content"-->
+                    <!--android:visibility="gone"-->
+                    <!--android:padding="@dimen/small_margin">-->
+
+                    <!--<LinearLayout-->
+                        <!--android:layout_width="0dp"-->
+                        <!--android:layout_height="wrap_content"-->
+                        <!--android:layout_weight="1"-->
+                        <!--android:orientation="horizontal"-->
+                        <!--android:weightSum="1">-->
+
+                        <!--<TextView-->
+                            <!--android:id="@+id/ExpiryTimeHeader"-->
+                            <!--style="@style/Base.TextAppearance.AppCompat.Subhead"-->
+                            <!--android:layout_width="0dp"-->
+                            <!--android:layout_height="wrap_content"-->
+                            <!--android:layout_weight="0.4"-->
+
+                            <!--android:text="@string/expiryTime" />-->
+
+                        <!--<TextView-->
+                            <!--android:id="@+id/ExpiryTimeValue"-->
+                            <!--style="@style/Base.TextAppearance.AppCompat.Subhead"-->
+                            <!--android:layout_width="0dp"-->
+                            <!--android:layout_height="wrap_content"-->
+                            <!--android:layout_weight="0.6"-->
+                            <!--android:text="4.33 PM Jan 28" />-->
+                    <!--</LinearLayout>-->
+                <!--</TableRow>-->
+
+                <!--<TableRow-->
+                    <!--android:layout_width="match_parent"-->
+                    <!--android:layout_height="wrap_content"-->
+                    <!--android:padding="@dimen/small_margin">-->
+
+                    <!--<LinearLayout-->
+                        <!--android:layout_width="0dp"-->
+                        <!--android:layout_height="wrap_content"-->
+                        <!--android:layout_weight="1"-->
+                        <!--android:orientation="horizontal"-->
+                        <!--android:weightSum="1">-->
+
+                        <!--<TextView-->
+                            <!--android:id="@+id/NoOfAdultHeader"-->
+                            <!--style="@style/Base.TextAppearance.AppCompat.Subhead"-->
+                            <!--android:layout_width="0dp"-->
+                            <!--android:layout_height="wrap_content"-->
+                            <!--android:layout_weight="0.4"-->
+                            <!--android:text="@string/Noofadult" />-->
+
+                        <!--<TextView-->
+                            <!--android:id="@+id/NoOfAdultValue"-->
+                            <!--style="@style/Base.TextAppearance.AppCompat.Subhead"-->
+                            <!--android:layout_width="0dp"-->
+                            <!--android:layout_height="wrap_content"-->
+                            <!--android:layout_weight="0.6"-->
+                            <!--android:text=" 1 * 2 = 12.00 " />-->
+                    <!--</LinearLayout>-->
+                <!--</TableRow>-->
+
+                <!--<TableRow-->
+                    <!--android:layout_width="match_parent"-->
+                    <!--android:layout_height="wrap_content"-->
+                    <!--android:padding="@dimen/small_margin">-->
+
+                    <!--<LinearLayout-->
+                        <!--android:layout_width="0dp"-->
+                        <!--android:layout_height="wrap_content"-->
+                        <!--android:layout_weight="1"-->
+                        <!--android:orientation="horizontal"-->
+                        <!--android:weightSum="1">-->
+
+                        <!--<TextView-->
+                            <!--android:id="@+id/NoOfChildHeader"-->
+                            <!--style="@style/Base.TextAppearance.AppCompat.Subhead"-->
+                            <!--android:layout_width="0dp"-->
+                            <!--android:layout_height="wrap_content"-->
+                            <!--android:layout_weight="0.4"-->
+                            <!--android:text="@string/Noofchild" />-->
+
+                        <!--<TextView-->
+                            <!--android:id="@+id/NoOfchildValue"-->
+                            <!--style="@style/Base.TextAppearance.AppCompat.Subhead"-->
+                            <!--android:layout_width="0dp"-->
+                            <!--android:layout_height="wrap_content"-->
+                            <!--android:layout_weight="0.6"-->
+                            <!--android:text=" 0 " />-->
+                    <!--</LinearLayout>-->
+                <!--</TableRow>-->
+
+                <!--<View-->
+                    <!--android:layout_width="match_parent"-->
+                    <!--android:layout_height="@dimen/divider_height_small"-->
+                    <!--android:layout_marginTop="@dimen/medium_margin"-->
+                    <!--android:background="@color/divider_color" />-->
+
+                <!--<TableRow-->
+                    <!--android:layout_width="match_parent"-->
+                    <!--android:layout_height="wrap_content"-->
+                    <!--android:padding="@dimen/small_margin">-->
+
+                    <!--<LinearLayout-->
+                        <!--android:layout_width="0dp"-->
+                        <!--android:layout_height="wrap_content"-->
+                        <!--android:layout_weight="1"-->
+                        <!--android:orientation="horizontal"-->
+                        <!--android:weightSum="1">-->
+
+                        <!--<TextView-->
+                            <!--android:id="@+id/TotalAmountHeader"-->
+                            <!--style="@style/Base.TextAppearance.AppCompat.Subhead"-->
+                            <!--android:layout_width="0dp"-->
+                            <!--android:layout_height="wrap_content"-->
+                            <!--android:layout_weight="0.4"-->
+                            <!--android:text="@string/TotalAmount" />-->
+
+                        <!--<TextView-->
+                            <!--android:id="@+id/TotalAmountValue"-->
+                            <!--style="@style/Base.TextAppearance.AppCompat.Subhead"-->
+                            <!--android:layout_width="0dp"-->
+                            <!--android:layout_height="wrap_content"-->
+                            <!--android:layout_weight="0.6"-->
+                            <!--android:text="Rs 12.00" />-->
+                    <!--</LinearLayout>-->
+                <!--</TableRow>-->
+
+                <!--<View-->
+                    <!--android:layout_width="match_parent"-->
+                    <!--android:layout_height="@dimen/divider_height_small"-->
+                    <!--android:layout_marginTop="@dimen/medium_margin"-->
+                    <!--android:background="@color/divider_color" />-->
+
+
+            <!--</TableLayout>-->
+        <!--</LinearLayout>-->
+    <!--</android.support.v7.widget.CardView>-->
+
+
+    <!--<LinearLayout-->
+        <!--android:layout_width="match_parent"-->
+        <!--android:layout_height="wrap_content"-->
+        <!--android:layout_marginTop="310dp"-->
+        <!--android:layout_weight="1"-->
+        <!--android:orientation="horizontal"-->
+        <!--android:weightSum="2">-->
+
+        <!--<Button-->
+            <!--android:id="@+id/button_home"-->
+
+            <!--android:layout_width="match_parent"-->
+            <!--android:layout_height="wrap_content"-->
+            <!--android:layout_gravity="center"-->
+            <!--android:layout_margin="@dimen/small_margin"-->
+            <!--android:layout_weight="1"-->
+            <!--android:text="Home"-->
+            <!--android:visibility="visible" />-->
+
+        <!--<Button-->
+            <!--android:id="@+id/button_print"-->
+
+            <!--android:layout_width="match_parent"-->
+            <!--android:layout_height="wrap_content"-->
+            <!--android:layout_gravity="center"-->
+            <!--android:layout_margin="@dimen/small_margin"-->
+            <!--android:layout_weight="1"-->
+            <!--android:text="Print"-->
+            <!--android:visibility="visible" />-->
+    <!--</LinearLayout>-->
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

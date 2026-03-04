@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:padding="@dimen/activity_horizontal_margin">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/imgAnnouncement"
+        android:layout_below="@+id/rlDriverDetails"
+        android:layout_marginBottom="@dimen/common_10_dp"
+        android:layout_marginTop="@dimen/common_10_dp"
+        android:background="@drawable/bg_rectangle_green"
+        android:padding="@dimen/common_1_dp">
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:id="@+id/textViewTitle"
+            style="@style/AppThemeTextViewStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:gravity="center"
+            android:textSize="24dp"
+            android:padding="@dimen/common_10_dp"
+            android:background="#008000"
+            android:text="@string/time_remaining"
+            app:font_type_face="regular" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_centerInParent="true">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtBreakTimeRemainingText"
+                style="@style/digitalTextStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="22sp"
+                android:text="30 Mins. Break"
+                android:textColor="#008000"
+                app:font_type_face="regular"
+                android:layout_centerHorizontal="true" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtBreakTimeRemaining"
+                style="@style/digitalTextStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="30sp"
+                android:text="08:00"
+                android:textColor="#008000"
+                app:font_type_face="regular"
+                android:layout_below="@+id/txtBreakTimeRemainingText"
+                android:layout_centerHorizontal="true"/>
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtTimeRemainingTitle"
+                style="@style/digitalTextStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="22sp"
+                android:text="Driving Time"
+                android:textColor="#008000"
+                app:font_type_face="regular"
+                android:layout_marginTop="40dp"
+                android:layout_below="@+id/txtBreakTimeRemaining"
+                android:layout_centerHorizontal="true"/>
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtTimeRemaining"
+                style="@style/digitalTextStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="24:42"
+                android:textSize="85sp"
+                android:textColor="#008000"
+                app:font_type_face="regular"
+                android:layout_marginTop="55dp"
+                android:layout_below="@+id/txtBreakTimeRemaining"
+                android:layout_centerHorizontal="true"/>
+
+        </RelativeLayout>
+
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/baseTextView"
+                style="@style/AppThemeTextViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:gravity="center"
+                android:textSize="24dp"
+                android:padding="@dimen/common_10_dp"
+                android:background="#008000"
+                android:text="@string/time_remaining"
+                app:font_type_face="regular"
+                android:visibility="gone"/>
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+    <ImageView
+        android:id="@+id/imgAnnouncement"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentRight="true"
+        android:clickable="true"
+        android:src="@drawable/ic_volume" />
+
+</RelativeLayout>

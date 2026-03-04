@@ -1,0 +1,40 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="280dp"
+    android:background="#ffffffff">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your request has been sent for sent for aproval"
+        android:id="@+id/text_dialog"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:paddingBottom="10dp"
+        android:textSize="18sp"
+        android:textColor="#ff000000"
+        android:gravity="center_horizontal"
+        android:layout_centerVertical="true"/>
+
+    <View
+        android:id="@+id/separator_1"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="5dp"
+        android:background="#e86752"/>
+
+
+    <Button
+        android:layout_width="55dp"
+        android:layout_height="30dp"
+        android:id="@+id/btn_dialog"
+        android:text="OK"
+        android:textColor="#fff"
+        android:background="#33b5e5"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="10dp"/>
+
+</RelativeLayout>

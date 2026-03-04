@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.tms">
+
+
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" />
+    <uses-feature android:name="android.hardware.camera.autofocus" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="true" />
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- Required to register a SyncStatusObserver to display a "syncing..." progress indicator. -->
+    <uses-permission android:name="android.permission.READ_SYNC_STATS"/>
+    <!-- Required to enable our SyncAdapter after it's created. -->
+    <uses-permission android:name="android.permission.WRITE_SYNC_SETTINGS"/>
+    <!-- Required because we're manually creating a new account. -->
+    <uses-permission android:name="android.permission.AUTHENTICATE_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.GET_TASKS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+
+
+
+
+    <application
+        android:name="com.the_tms.ui.activity.CustomApplication"
+        android:allowBackup="true"
+        android:usesCleartextTraffic="true"
+        android:requestLegacyExternalStorage="true"
+        android:hardwareAccelerated="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:largeHeap="true">
+        <activity android:name="com.the_tms.ui.activity.LoginActivity"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <intent-filter>
+                <data android:scheme="sampleuri"/>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+            </intent-filter>
+
+
+        </activity>
+
+        <activity
+            android:name="com.the_tms.ui.activity.DeviceListActivity"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name="com.the_tms.ui.activity.DriverDetailsActivity"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name="com.the_tms.ui.activity.DriverStatusActivity"
+            android:screenOrientation="portrait" />
+
+
+        <activity
+            android:name="com.the_tms.ui.activity.CurrentStatusActivity"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name="com.the_tms.ui.activity.ExemptionActivity"
+            android:screenOrientation="portrait" />
+
+        <activity android:name="com.the_tms.ui.activity.StatusChangeActivity"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name="com.the_tms.camera.ZoomCroppingActivity"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden|orientation|screenSize"/>
+
+        <activity
+            android:name="com.the_tms.camera.CameraView"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"/>
+
+        <activity android:name="com.the_tms.ui.activity.BluetoothDeviceListActivity"
+            android:screenOrientation="portrait"/>
+
+        <activity android:name="com.the_tms.ui.activity.DriverLogDetailPage"
+            android:screenOrientation="portrait"/>
+
+        <activity android:name="com.the_tms.ui.activity.ViewActivity"
+            android:screenOrientation="portrait"/>
+
+        <activity android:name="com.the_tms.ui.activity.CurrentStatusActivityGreen"
+            android:screenOrientation="portrait"/>
+
+        <activity android:name="com.the_tms.ui.activity.CurrentStatusActivityYellow"
+            android:screenOrientation="portrait"/>
+
+        <activity android:name="com.the_tms.ui.activity.DotInspectionModeActivity"
+            android:screenOrientation="portrait"/>
+
+        <activity android:name="com.the_tms.ui.activity.EditStatusActivity"
+            android:screenOrientation="portrait"/>
+
+        <activity android:name="com.the_tms.ui.activity.FormAndMannerActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+
+        <activity android:name="com.the_tms.ui.activity.HosErrorActivity"
+            android:screenOrientation="portrait"/>
+
+        <activity android:name="com.the_tms.camera.DocumentsActivity"
+            android:screenOrientation="portrait"/>
+
+        <activity android:name="com.the_tms.camera.DocumentsActivityNew"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"
+            android:configChanges="orientation|keyboardHidden|screenSize"/>
+
+        <activity android:name="com.the_tms.ui.activity.DriverDocumentDetailActivity"
+            android:screenOrientation="portrait"/>
+
+        <activity android:name="com.the_tms.ui.activity.DriverDocumentsActivity"
+            android:screenOrientation="portrait"/>
+
+        <activity android:name="com.the_tms.ui.activity.ViewLogActivity"
+            android:screenOrientation="portrait"/>
+
+        <activity android:name="com.the_tms.camera.InvokeCamera"
+            android:screenOrientation="portrait"/>
+
+        <activity android:name="com.the_tms.ui.activity.EditStatusPageActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+
+        <activity android:name="com.the_tms.camera.InvokeCameraDialogue"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"
+            android:configChanges="orientation|keyboardHidden|screenSize"/>
+
+        <activity
+            android:name="com.the_tms.ui.activity.BluetoothDeviceListActivityPopup"
+            android:label="@string/select_device"
+            android:theme="@style/Theme.AppCompat.DayNight.Dialog.Alert"/>
+
+        <activity android:name="com.the_tms.ui.activity.PdfActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+        
+        <activity android:name="com.the_tms.ui.activity.PdfViewActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+
+        <activity android:name="com.the_tms.ui.activity.PDFViewer"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+
+        <activity android:name="com.the_tms.ui.activity.ChangeSettingsPage"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+
+        <activity android:name="com.the_tms.ui.activity.EnableAutoDateAndTimePromptActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+
+        <activity android:name="com.the_tms.ui.activity.EnableGPSPrompt"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden"/>
+
+        <activity android:name="com.the_tms.ui.activity.DivrCheckListActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan"
+            android:theme="@style/Theme.AppCompat.Light.Dialog.Alert"/>
+
+        <activity android:name="com.the_tms.ui.activity.AddRemoveDefectUnits"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan"
+            android:theme="@style/Theme.AppCompat.Light.Dialog.Alert"/>
+
+        <activity android:name="com.the_tms.ui.activity.CheckForEditedStatusByAdminActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan"
+            android:theme="@style/Theme.AppCompat.Light.Dialog.Alert"/>
+
+        <activity android:name="com.the_tms.ui.activity.ViewActiveTripsActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan"
+            android:theme="@style/Theme.AppCompat.Light.Dialog.Alert"/>
+
+        <activity android:name="com.the_tms.ui.activity.CheckForUnidentifiedLogsByAdmin"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan"/>
+
+        <!--<meta-data
+            android:name="io.fabric.ApiKey"
+            android:value="fbbf08519f861348e812af7a39c8a1eb1b3f6882"
+            />-->
+
+        <service android:name="com.the_tms.service.UploadService"/>
+        <service android:name="com.the_tms.service.UploadService2"/>
+        <service android:name="com.the_tms.service.OneMinForeGroundService"/>
+        <service android:name="com.the_tms.service.GpsService"/>
+        <service android:name="com.the_tms.service.GpsFusedService"/>
+        <!--Developers should put application credentials here.To obtain them, please register the application at developer.here.com-->
+        <!--<meta-data-->
+            <!--android:name="com.here.android.maps.appid"-->
+            <!--android:value="oqQqAt8y3Aq9JmGnssQv" />-->
+        <!--<meta-data-->
+            <!--android:name="com.here.android.maps.apptoken"-->
+            <!--android:value="WLkmxF0V4DMBvEUz6F9UQw" />-->
+        <!--<meta-data-->
+            <!--android:name="com.here.android.maps.license.key"-->
+            <!--android:value="GoUhoko8tNt3UTKxalsT0mBhoxmCgkQdbrtvzCW+g6JH+8fU8TbEn/KBscl/iwGvi6S7luFc7OS6V+YN3AAqXNlNXQ/O9XlGBqZFRi9l8Ncr/EGK8uCGM//LavzVej+SbURbiu97eoGp+gsIQq6gDcUaYNYDSBi1YsLp3cALpHqLsBV/Lim6q7bY+R2mGLv/7Y06/TAVc2gdw7zcuzmmrfCXYw7ybST5V8x4gDatjnIAeaMR5K5NOc6L6A41taL9Lp4f0guJLqqkBLXV+HKyZ4i4hMW2OtJZEmN3/E0Cwv6Q+rGDpAFxSbabwTkiNJsZehyg+9GdLzkV6EDmZhCJi1Uk3JVjmkjBxDjSzsvNBRmXsZmhA3ZKGmQhPAU4gOr9WEtY96Wueb4KQ2VvNPYcqdmLehNM15yT1VUCjOMVU8aVPfgl44/EjJwkbLeKBKZnWss6QqBkBWY6jQT4IGkrQvodOLATzGO2RSuB+Ewgl9aPI6mYRLI1Fcj3SCfytsRsD6ErXbPZQ3yxYLuHru/1Tl8mFbrVTcrnSLap7kFGsWhpfQ0y+/S51JxjvhZx4UZCZXmQq4MZEZt3Zivz7GJIRhXjpOGtEXVAuaHzz/1d+PL2nGB7MkLQjo7nOSZzkmGNQKXPFNS4GSZKFbDIAMKycedsb6Q4/IcyhyEQ/6d5GIQ=" />-->
+
+        <!--<service-->
+            <!--android:name="com.here.android.mpa.service.MapService"-->
+            <!--android:label="HereMapService"-->
+            <!--android:process="global.Here.Map.Service.v2"-->
+            <!--android:exported="true">-->
+            <!--<intent-filter>-->
+                <!--<action android:name="com.here.android.mpa.service.MapService">-->
+                <!--</action>-->
+            <!--</intent-filter>-->
+        <!--</service>-->
+
+        <provider
+            android:name="com.the_tms.content_provider.TxnContentProvider"
+            android:authorities="com.the_tms"
+            android:syncable="true"
+            android:exported="false" />
+
+        <!-- This service implements our SyncAdapter. It needs to be exported, so that the system
+        sync framework can access it. -->
+        <service android:name="com.the_tms.sync_adapter.TxnSyncService"
+            android:process=":sync"
+            android:exported="true">
+            <!-- This intent filter is required. It allows the system to launch our sync service
+            as needed. -->
+            <intent-filter>
+                <action android:name="android.content.SyncAdapter" />
+            </intent-filter>
+            <!-- This points to a required XML file which describes our SyncAdapter. -->
+            <meta-data android:name="android.content.SyncAdapter"
+                android:resource="@xml/syncadapter" />
+        </service>
+
+        <!-- This implements the account we'll use as an attachment point for our SyncAdapter. Since
+        our SyncAdapter doesn't need to authenticate the current user (it just fetches a public RSS
+        feed), this account's implementation is largely empty.
+
+        It's also possible to attach a SyncAdapter to an existing account provided by another
+        package. In that case, this element could be omitted here. -->
+
+
+        <service android:name="com.the_tms.authenticator.TxnAuthenticatorService">
+            <!-- Required filter used by the system to launch our account service. -->
+            <intent-filter>
+                <action android:name="android.accounts.AccountAuthenticator" />
+            </intent-filter>
+            <!-- This points to an XMLf ile which describes our account service. -->
+            <meta-data android:name="android.accounts.AccountAuthenticator"
+                android:resource="@xml/authenticator" />
+        </service>
+
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths"/>
+        </provider>
+
+    </application>
+
+</manifest>

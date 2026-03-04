@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/partName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Part Name"
+        android:textSize="20dp"
+        android:layout_centerHorizontal="true"/>
+
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/defectDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Description"
+        android:textSize="17dp"
+        android:layout_marginLeft="@dimen/common_5_dp"
+        android:visibility="gone"/>
+
+</RelativeLayout>

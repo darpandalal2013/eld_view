@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@+id/relativeLayout"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal">
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/status"
+        android:layout_width="@dimen/common_50_dp"
+        android:layout_height="@dimen/common_50_dp"
+        android:text="SB"
+        android:textSize="15sp"
+        android:gravity="center"
+        android:background="@android:color/darker_gray"/>
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/startTime"
+        android:layout_width="130dp"
+        android:layout_height="@dimen/common_50_dp"
+        android:text="12:00 AM ADT"
+        android:textSize="16sp"
+        android:layout_toRightOf="@+id/status"
+        android:layout_toEndOf="@+id/status"
+        android:gravity="center"/>
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/totalTime"
+        android:layout_width="120dp"
+        android:layout_height="@dimen/common_50_dp"
+        android:text="8 hr 30 min"
+        android:textSize="16sp"
+        android:layout_toRightOf="@+id/startTime"
+        android:layout_toEndOf="@+id/startTime"
+        android:gravity="center"/>
+
+</RelativeLayout>

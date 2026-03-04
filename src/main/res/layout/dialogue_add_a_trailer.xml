@@ -1,0 +1,120 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="300dp"
+    android:background="#ffffffff">
+
+    <TextView
+        android:id="@+id/heading"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/common_40_dp"
+        android:text="Add a trailer"
+        android:textSize="23sp"
+        android:textColor="#000"
+        android:gravity="center"/>
+
+    <View
+        android:id="@+id/separator"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@color/gray"
+        android:layout_below="@+id/heading"/>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/separator"
+            android:orientation="vertical"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Unit:"
+                android:id="@+id/text_dialog"
+                android:layout_below="@+id/heading"
+                android:layout_marginTop="@dimen/common_10_dp"
+                android:textSize="20sp"
+                android:textColor="#ff000000" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/unitNumberEt"
+                style="@style/EditTextLoginStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="14252"
+                app:font_type_face="regular"
+                android:layout_below="@+id/text_dialog"/>
+
+            <include layout="@layout/layout_grey_horizontal_line" />
+
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="The Unit you have connected to is not in the Database please add the details to add the equipment to the database"
+                android:id="@+id/recipient_email_tv"
+                android:layout_marginTop="@dimen/common_10_dp"
+                android:paddingBottom="10dp"
+                android:textSize="16sp"
+                android:textColor="#ff000000"
+                android:background="#f1f2f2"/>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:id="@+id/addTrailerButton"
+                    android:text="Add"
+                    android:textAllCaps="false"
+                    android:textColor="#fff"
+                    style="@style/AppThemeButtonStyle"
+                    android:layout_weight="1"
+                    android:layout_marginRight="@dimen/common_15_dp"
+                    android:layout_marginEnd="@dimen/common_15_dp"
+                    android:layout_marginTop="@dimen/common_10_dp"
+                    android:layout_marginBottom="10dp"/>
+
+                <Button
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:id="@+id/cancelButton"
+                    android:text="Cancel"
+                    android:textColor="#fff"
+                    style="@style/AppThemeButtonStyle"
+                    android:textAllCaps="false"
+                    android:layout_weight="1"
+                    android:layout_marginLeft="@dimen/common_15_dp"
+                    android:layout_marginStart="@dimen/common_15_dp"
+                    android:layout_marginTop="@dimen/common_10_dp"
+                    android:layout_marginBottom="10dp"/>
+
+            </LinearLayout>
+        </LinearLayout>
+
+
+
+
+
+
+    <View
+        android:id="@+id/separator_1"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="5dp"
+        android:background="#e86752"/>
+
+
+
+
+</RelativeLayout>

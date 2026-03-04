@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/activity_horizontal_margin">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <com.the_tms.ui.custom.CustomTextView
+                    android:id="@+id/txtLabelEnterDateHere"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:layout_centerVertical="true"
+                    android:text="@string/date_enter_here"
+                    android:textColor="@color/red"
+                    android:textSize="@dimen/h2"
+                    app:font_type_face="regular" />
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/common_20_dp"
+                    android:layout_marginRight="@dimen/common_20_dp"
+                    android:layout_toLeftOf="@id/txtLabelEnterDateHere"
+                    android:layout_toStartOf="@id/txtLabelEnterDateHere"
+                    android:src="@drawable/ic_left_arrow" />
+
+                <ImageView
+                    android:id="@+id/textViewTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/common_20_dp"
+                    android:layout_marginStart="@dimen/common_20_dp"
+                    android:layout_toEndOf="@id/txtLabelEnterDateHere"
+                    android:layout_toRightOf="@id/txtLabelEnterDateHere"
+                    android:src="@drawable/ic_right_arrow" />
+
+                <ImageView
+                    android:id="@+id/shareBtn"
+                    android:layout_width="@dimen/common_30_dp"
+                    android:layout_height="@dimen/common_30_dp"
+                    android:background="@drawable/share_icon_new"
+                    android:layout_marginLeft="@dimen/common_10_dp"
+                    android:layout_marginStart="@dimen/common_10_dp"
+                    android:layout_toRightOf="@+id/textViewTitle"
+                    android:layout_toEndOf="@+id/textViewTitle"/>
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/common_1_dp"
+                android:layout_marginBottom="@dimen/common_30_dp"
+                android:layout_marginTop="@dimen/common_10_dp"
+                android:background="@color/black" />
+
+            <include layout="@layout/layout_details" />
+
+            <ImageView
+                android:id="@+id/imgGraph"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/common_100_dp"
+                android:layout_marginTop="@dimen/common_10_dp"
+                android:background="@drawable/graph" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/gridTimeLineChart"
+                android:layout_width="match_parent"
+                android:layout_height="240dp"
+                android:layout_marginTop="@dimen/common_20_dp"
+                android:background="@drawable/bg_red_rectangle"
+                android:nestedScrollingEnabled="true"
+                android:numColumns="5"
+                android:scrollbars="none"
+                android:smoothScrollbar="true"
+                app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/common_100_dp"
+                android:layout_marginBottom="@dimen/common_10_dp"
+                android:layout_marginEnd="@dimen/common_30_dp"
+                android:layout_marginLeft="@dimen/common_30_dp"
+                android:layout_marginRight="@dimen/common_30_dp"
+                android:layout_marginStart="@dimen/common_30_dp"
+                android:layout_marginTop="@dimen/common_10_dp"
+                android:background="@drawable/bg_rectangle">
+
+                <com.the_tms.ui.custom.CustomTextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_centerHorizontal="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginTop="@dimen/common_10_dp"
+                    android:layout_margin="@dimen/common_1_dp"
+                    android:background="@drawable/signature"
+                    android:gravity="center"
+                    app:font_type_face="regular" />
+
+            </RelativeLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

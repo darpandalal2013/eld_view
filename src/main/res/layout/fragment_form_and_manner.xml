@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/common_10_dp"
+            android:orientation="vertical"
+            android:paddingBottom="@dimen/activity_horizontal_margin"
+            android:paddingEnd="@dimen/activity_horizontal_margin"
+            android:paddingLeft="@dimen/activity_horizontal_margin"
+            android:paddingRight="@dimen/activity_horizontal_margin"
+            android:paddingStart="@dimen/activity_horizontal_margin">
+
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtErrorDate"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/date"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtTotalMiles"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/total_miles"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtTruck"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/truck"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtTrailer"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/trailer_txt"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtCarrier"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/carrier"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtSignature"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/signature"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtStartTime"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/start_time"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtMOfficeAddress"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/m_office_address"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtRemarks"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/remarks"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtCoDriver"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/co_driver"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtTotalHrs"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/total_hrs"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtShipper"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/shipper_bol_commodity"
+                app:font_type_face="regular" />
+
+            <include layout="@layout/layout_update_and_cancel_button" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

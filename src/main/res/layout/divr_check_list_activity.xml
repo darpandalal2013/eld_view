@@ -1,0 +1,561 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.the_tms.ui.custom.CustomTextView
+        style="@style/GrayThemeButtonStyle"
+        android:id="@+id/saveBtn"
+        android:layout_width="110dp"
+        android:layout_height="wrap_content"
+        android:text="Ok"
+        android:textSize="20sp"
+        android:gravity="center"
+        android:layout_gravity="center"
+        app:font_type_face="regular"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="@dimen/common_15_dp"/>
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/saveBtn"
+        android:layout_marginBottom="@dimen/common_10_dp">
+
+        <LinearLayout
+            android:id="@+id/parentLinerLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="@dimen/common_10_dp"
+            android:layout_marginBottom="@dimen/common_10_dp"
+            android:paddingBottom="@dimen/common_20_dp">
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder0"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent0"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder6"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder7"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent7"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder8"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder9"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent9"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder10"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent10"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder11"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent11"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder12"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent12"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder13"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent13"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder14"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent14"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder15"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent15"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder16"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent16"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder17"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent17"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder18"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent18"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder19"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent19"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder20"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent20"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder21"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent21"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder22"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent22"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder23"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent23"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder24"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent24"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder25"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent25"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder26"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent26"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder27"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent27"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder28"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent28"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder29"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent29"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder30"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent30"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder31"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent31"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder32"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent32"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder33"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent33"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder34"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent34"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder35"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent35"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder36"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent36"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder37"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent37"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+
+            <CheckBox
+                android:id="@+id/checkboxViewHolder38"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Box View Holder"/>
+
+            <EditText
+                android:id="@+id/checkboxContent38"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Comment"
+                android:visibility="gone"/>
+        </LinearLayout>
+
+
+
+    </ScrollView>
+
+
+
+
+
+
+
+
+
+</RelativeLayout>

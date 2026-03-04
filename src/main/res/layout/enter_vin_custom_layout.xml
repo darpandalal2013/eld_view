@@ -1,0 +1,84 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="130dp"
+    android:background="#ffffffff">
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/separator"
+        android:orientation="vertical"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cound not find vin number"
+            android:id="@+id/text_dialog"
+            android:layout_below="@+id/heading"
+            android:layout_marginTop="@dimen/common_10_dp"
+            android:textSize="20sp"
+            android:textColor="#ff000000" />
+
+        <com.the_tms.ui.custom.CustomEditText
+            android:id="@+id/enteredVinNumber"
+            style="@style/EditTextLoginStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Please Enter vin Manually"
+            app:font_type_face="regular"
+            android:layout_below="@+id/text_dialog"/>
+
+        <include layout="@layout/layout_grey_horizontal_line" />
+
+
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/lin_btn"
+            android:layout_gravity="right"
+            android:orientation="horizontal">
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:id="@+id/AddVinBtn"
+                android:text="Continue"
+                android:textAllCaps="false"
+                android:textColor="#fff"
+                style="@style/AppThemeButtonStyle"
+                android:layout_weight="1"
+                android:layout_marginRight="@dimen/common_15_dp"
+                android:layout_marginEnd="@dimen/common_15_dp"
+                android:layout_marginTop="@dimen/common_10_dp"
+                android:layout_marginBottom="10dp"/>
+
+
+
+        </LinearLayout>
+    </LinearLayout>
+
+
+
+
+
+
+    <View
+        android:id="@+id/separator_1"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+      android:layout_alignParentBottom="true"
+        android:layout_marginTop="5dp"
+        android:background="#e86752"/>
+
+
+
+
+</RelativeLayout>

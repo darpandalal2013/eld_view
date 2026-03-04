@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:padding="@dimen/activity_horizontal_margin">
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:visibility="gone">
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:id="@+id/editButton"
+            style="@style/OutLineButtonStyle"
+            android:layout_width="match_parent"
+            android:layout_height="35dp"
+            android:layout_margin="@dimen/common_5_dp"
+            android:layout_marginTop="@dimen/common_10_dp"
+            android:layout_weight="1"
+            android:text="Edit" />
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:id="@+id/signatureBtn"
+            style="@style/OutLineButtonStyle"
+            android:layout_width="match_parent"
+            android:layout_height="35dp"
+            android:layout_marginTop="@dimen/common_10_dp"
+            android:text="Sign"
+            android:layout_weight="1"
+            android:layout_margin="@dimen/common_5_dp"/>
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:id="@+id/documentsBtn"
+            style="@style/OutLineButtonStyle"
+            android:layout_width="match_parent"
+            android:layout_height="35dp"
+            android:layout_marginTop="@dimen/common_10_dp"
+            android:text="Docs."
+            android:layout_weight="1"
+            android:layout_margin="@dimen/common_5_dp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/linearLayout1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@+id/linearLayout"
+        android:visibility="gone">
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:id="@+id/formAndMannerBtn"
+            style="@style/OutLineButtonStyle"
+            android:layout_width="match_parent"
+            android:layout_height="35dp"
+            android:layout_marginTop="@dimen/common_10_dp"
+            android:text="Form &amp; Manner"
+            app:font_type_face="regular"
+            android:layout_weight="1"
+            android:layout_margin="@dimen/common_5_dp"/>
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:id="@+id/hosErrorBtn"
+            style="@style/OutLineButtonStyle"
+            android:layout_width="match_parent"
+            android:layout_height="35dp"
+            android:layout_marginTop="@dimen/common_10_dp"
+            android:text="Hos Error"
+            app:font_type_face="regular"
+            android:layout_weight="1"
+            android:layout_margin="@dimen/common_5_dp"/>
+    </LinearLayout>
+
+
+
+    <ImageView
+        android:id="@+id/imgGraph"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="@drawable/graph_new"
+        android:layout_marginBottom="@dimen/common_10_dp"
+        android:layout_below="@+id/linearLayout1"
+        android:layout_marginTop="@dimen/common_10_dp"
+        android:visibility="gone"/>
+
+    <com.github.mikephil.charting.charts.LineChart
+        android:id="@+id/chart1"
+        android:layout_width="match_parent"
+        android:layout_below="@+id/linearLayout1"
+        android:layout_height="130dp"
+        android:visibility="invisible"/>
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/txtDisplayError"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/chart1"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="@dimen/common_10_dp"
+        android:text="Logs"
+        android:textColor="@color/red"
+        android:textSize="@dimen/h2"
+        app:font_type_face="regular"
+        android:visibility="gone"/>
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtDisplayError"
+        android:background="@drawable/bg_rectangle"
+        android:padding="@dimen/common_1_dp"
+        android:visibility="invisible">
+
+        <ListView
+            android:id="@+id/logsListView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbarSize="@dimen/common_5_dp"
+            android:scrollbarThumbVertical="@color/red"
+            android:scrollbars="vertical" />
+    </RelativeLayout>
+
+    <!--<LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:id="@+id/viewPdf"
+            style="@style/AppThemeButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View"
+            android:textSize="18sp"
+            app:font_type_face="regular"
+            android:layout_gravity="center"
+            android:layout_weight="1"
+            android:layout_marginRight="@dimen/common_20_dp"
+            android:layout_marginEnd="@dimen/common_20_dp"/>
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:id="@+id/sendPdf"
+            style="@style/AppThemeButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View"
+            android:textSize="18sp"
+            app:font_type_face="regular"
+            android:layout_gravity="center"
+            android:layout_weight="1"
+            android:layout_marginLeft="@dimen/common_20_dp"
+            android:layout_marginStart="@dimen/common_20_dp"/>
+
+    </LinearLayout>-->
+
+
+
+
+
+    <com.victor.loading.rotate.RotateLoading
+        android:id="@+id/rotateLoading"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        app:loading_width="5dp"
+        app:loading_color="#60CA222C"
+        android:layout_centerInParent="true"/>
+
+
+</RelativeLayout>

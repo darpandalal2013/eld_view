@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="@dimen/activity_horizontal_margin">
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/txtLabelCertifyText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/i_certify_this_entries_are_true_n_and_correct"
+        android:textColor="@color/black"
+        android:textSize="@dimen/h1"
+        android:textStyle="italic"
+        app:font_type_face="regular_bold_italic" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/rlUpdateAndCancelButton"
+        android:layout_below="@id/txtLabelCertifyText"
+        android:layout_marginTop="@dimen/activity_horizontal_margin"
+        android:background="@drawable/bg_rectangle"
+        android:padding="@dimen/common_1_dp">
+
+        <ImageView
+            android:id="@+id/imgSignFingure"
+            android:layout_width="@dimen/common_100_dp"
+            android:layout_height="@dimen/common_100_dp"
+            android:layout_centerInParent="true"
+            android:src="@drawable/ic_sign_fingure"
+            android:visibility="gone"/>
+
+
+        <com.kyanogen.signatureview.SignatureView
+            xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:sign="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/signature_view"
+            sign:enableSignature="true"
+            sign:penSize="3dp"
+            sign:backgroundColor="#ffffff"
+            sign:penColor="#000000"/>
+
+        <com.the_tms.ui.custom.CustomTextView
+            style="@style/AppTextLabelStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_alignParentBottom="true"
+            android:text="Sign Here with Finger"
+            android:textSize="@dimen/h4"
+            app:font_type_face="regular" />
+
+    </RelativeLayout>
+
+    <include layout="@layout/layout_update_and_cancel_button" />
+
+</RelativeLayout>

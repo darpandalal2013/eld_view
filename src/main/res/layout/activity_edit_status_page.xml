@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/activity_horizontal_margin">
+
+            <ImageView
+                android:id="@+id/time_label"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/common_15_dp"
+                android:background="@drawable/time_label"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="-1.5dp"
+                android:layout_marginTop="@dimen/common_15_dp"
+                android:layout_marginBottom="-15dp"/>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="130dp">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="76dp"
+                    android:layout_marginStart="22.5dp"
+                    android:layout_marginTop="@dimen/common_15_dp"
+                    android:background="@drawable/graph_bg"/>
+
+                <com.github.mikephil.charting.charts.LineChart
+                    android:id="@+id/chart1"
+                    android:layout_width="match_parent"
+                    android:layout_marginStart="-5dp"
+                    android:layout_marginEnd="-15dp"
+                    android:layout_height="130dp"/>
+
+                <com.waynell.videorangeslider.RangeSlider
+                    app:lineHeight="3dp"
+                    app:lineColor="@color/colorAccent"
+                    app:thumbWidth="1dp"
+                    app:tickCount="1440"
+                    app:rightThumbIndex="1440"
+                    app:leftThumbIndex="0"
+                    android:id="@+id/range_slider"
+                    android:layout_width="match_parent"
+                    android:layout_height="77dp"
+                    android:layout_marginTop="14.5dp"
+                    android:layout_marginStart="22dp"/>
+
+            </RelativeLayout>
+
+
+
+
+            <com.github.paolorotolo.expandableheightlistview.ExpandableHeightListView
+                android:id="@+id/expandable_listView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <RelativeLayout
+                android:id="@+id/rlTime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/common_10_dp">
+
+                <View
+                    android:id="@+id/viewHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/gray" />
+
+                <View
+                    android:id="@+id/viewDivider"
+                    android:layout_width="@dimen/common_1_dp"
+                    android:layout_height="@dimen/common_40_dp"
+                    android:layout_centerHorizontal="true"
+                    android:background="@color/gray" />
+
+                <com.the_tms.ui.custom.CustomTextView
+                    android:id="@+id/startTimePicker"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_centerVertical="true"
+                    android:layout_toStartOf="@id/viewDivider"
+                    android:gravity="center"
+                    android:text="Start Time: 00.00 "
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/h4"
+                    app:font_type_face="regular" />
+
+                <com.the_tms.ui.custom.CustomTextView
+                    android:id="@+id/endTimePicker"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@id/viewDivider"
+                    android:gravity="center"
+                    android:text="End Time: 00.00 "
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/h4"
+                    app:font_type_face="regular" />
+
+                <com.the_tms.ui.custom.CustomTextView
+                    android:id="@+id/endTimeHint"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_toEndOf="@id/viewDivider"
+                    android:layout_below="@+id/endTimePicker"
+                    android:gravity="center"
+                    android:onClick="endTimePickerMethod"
+                    android:text="Tap here to set end time"
+                    android:textColor="@color/gray"
+                    android:textSize="11dp"
+                    app:font_type_face="regular"
+                    android:layout_marginTop="@dimen/common_10_dp"/>
+
+                <com.the_tms.ui.custom.CustomTextView
+                    android:id="@+id/startTimeHint"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_toStartOf="@id/viewDivider"
+                    android:layout_below="@+id/startTimePicker"
+                    android:gravity="center"
+                    android:text="Tap here to set start time"
+                    android:onClick="startTimePickerMethod"
+                    android:textColor="@color/gray"
+                    android:textSize="11dp"
+                    app:font_type_face="regular"
+                    android:layout_marginTop="@dimen/common_10_dp"/>
+            </RelativeLayout>
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/switchStatusBtn"
+                style="@style/AppThemeTextViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Switch Status"
+                android:drawablePadding="-25dp"
+                android:textSize="@dimen/h3"
+                android:drawableRight="@drawable/arrow"
+                android:drawableEnd="@drawable/arrow"
+                app:font_type_face="regular" />
+
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/common_10_dp"
+                android:layout_marginTop="@dimen/common_10_dp"
+                android:text="@string/location"
+                android:textColor="@color/black"
+                android:textSize="@dimen/h4"
+                android:visibility="gone"
+                app:font_type_face="regular" />
+
+            <EditText
+                android:id="@+id/edtLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/common_30_dp"
+                android:background="@drawable/bg_rectangle"
+                android:inputType="text"
+                android:hint="Location(optional)"
+                android:padding="@dimen/common_10_dp"
+                android:textSize="@dimen/h4" />
+
+
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/common_10_dp"
+                android:layout_marginTop="@dimen/common_30_dp"
+                android:text="@string/notes"
+                android:textColor="@color/black"
+                android:textSize="@dimen/h4"
+                app:font_type_face="regular" />
+
+            <EditText
+                android:id="@+id/driverNotes"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/common_60_dp"
+                android:background="@drawable/bg_rectangle"
+                android:gravity="top"
+                android:padding="@dimen/common_5_dp"
+                android:inputType="text"
+                android:hint="Notes(optional)"
+                android:textSize="@dimen/h4" />
+
+
+
+            <include layout="@layout/layout_update_and_cancel_button" />
+        </LinearLayout>
+    </ScrollView>
+
+    <com.victor.loading.rotate.RotateLoading
+        android:id="@+id/rotateLoading"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        app:loading_width="5dp"
+        app:loading_color="#60CA222C"
+        android:layout_centerInParent="true"/>
+
+</RelativeLayout>

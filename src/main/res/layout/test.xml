@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/activity_horizontal_margin">
+
+            <ImageView
+                android:id="@+id/imgGraph"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/common_100_dp"
+                android:layout_marginBottom="@dimen/common_15_dp"
+                android:background="@drawable/graph_new"/>
+
+            <RelativeLayout
+                android:id="@+id/rlTime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/common_10_dp"
+                android:visibility="visible">
+
+                <View
+                    android:id="@+id/viewHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/gray" />
+
+                <View
+                    android:id="@+id/viewDivider"
+                    android:layout_width="@dimen/common_1_dp"
+                    android:layout_height="@dimen/common_30_dp"
+                    android:layout_centerHorizontal="true"
+                    android:background="@color/gray" />
+
+                <com.the_tms.ui.custom.CustomTextView
+                    android:id="@+id/startTimePicker"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_centerVertical="true"
+                    android:layout_toLeftOf="@id/viewDivider"
+                    android:layout_toStartOf="@id/viewDivider"
+                    android:gravity="center"
+                    android:text="Start Time: 00.00 "
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/h4"
+                    app:font_type_face="regular" />
+
+                <com.the_tms.ui.custom.CustomTextView
+                    android:id="@+id/endTimePicker"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@id/viewDivider"
+                    android:layout_toRightOf="@id/viewDivider"
+                    android:gravity="center"
+                    android:text="End Time: 00.00 "
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/h4"
+                    app:font_type_face="regular" />
+
+            </RelativeLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/common_1_dp">
+
+                <Spinner
+                    android:id="@+id/spnSwitchStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/spinner_selector"
+                    android:entries="@array/switchStatus" />
+
+
+            </LinearLayout>
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/common_10_dp"
+                android:layout_marginTop="@dimen/common_10_dp"
+                android:text="@string/location"
+                android:textColor="@color/black"
+                android:textSize="@dimen/h4"
+                android:visibility="gone"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/edtLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/common_15_dp"
+                android:background="@drawable/bg_rectangle"
+                android:hint="@string/location"
+                android:padding="@dimen/common_10_dp"
+                android:textSize="@dimen/h4"
+                app:font_type_face="regular" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/common_15_dp"
+                android:orientation="vertical"
+                android:padding="@dimen/common_1_dp">
+
+                <Spinner
+                    android:id="@+id/spnActivity"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/spinner_selector"
+                    android:entries="@array/activity" />
+
+
+            </LinearLayout>
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/common_10_dp"
+                android:layout_marginTop="@dimen/common_10_dp"
+                android:text="@string/notes"
+                android:textColor="@color/black"
+                android:textSize="@dimen/h4"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtNotes"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/common_60_dp"
+                android:background="@drawable/bg_rectangle"
+                android:gravity="top"
+                android:padding="@dimen/common_5_dp"
+                android:textSize="@dimen/h4"
+                app:font_type_face="regular" />
+
+            <include layout="@layout/layout_update_and_cancel_button" />
+        </LinearLayout>
+    </ScrollView>
+
+
+</RelativeLayout>

@@ -1,0 +1,241 @@
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_name">The TMS</string>
+    <string name="io.branch.apiKey" translatable="false">key_live_mortxZZnjrL1Qst5yaLxEedpqrhJw87d</string>
+    <string name="login">Login</string>
+    <string name="is_require_text">%1$s is require.</string>
+    <string name="company_name">MC/DOT#</string>
+    <string name="driver_name">Driver Name</string>
+    <string name="password">Password</string>
+    <string name="available_devices">Available Devices</string>
+    <string name="connect">Connect</string>
+    <string name="proceed">Proceed</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="cancel">Cancel</string>
+    <string name="driver">Driver#:</string>
+    <string name="tractor">Tractor#:</string>
+    <string name="trailer">Trailer#:</string>
+    <string name="timezone">Time Zone:</string>
+    <string name="vin_number">Vin Number:</string>
+    <string name="eld_id">ELD ID#</string>
+    <string name="company">Company</string>
+    <string name="licence">License#</string>
+    <string name="license_state">License State</string>
+    <string name="check_if_you_have_co_driver">Check if you have Co-Driver.</string>
+    <string name="co_driver">Co-Driver</string>
+    <string name="confirm_details">Confirm Details</string>
+    <string name="driver_">Driver:</string>
+    <string name="truck_">Truck:</string>
+    <string name="trailer_">Trailer:</string>
+    <string name="shift">Shift</string>
+    <string name="driving">Driving</string>
+    <string name="cycle">Cycle</string>
+    <string name="driver_status_title">Current Driver Status</string>
+    <string name="current_status">Current Status</string>
+    <string name="off_duty">Off Duty</string>
+    <string name="dot_inspection_mode">Dot Inspection Mode</string>
+    <string name="vehicle_inspection_dvir">Vehicle Inspection(DVIR)</string>
+    <string name="view_logs">View &amp; Edit Logs</string>
+    <string name="enter_exception">Enter Exemption</string>
+    <string name="change_status">Change Status</string>
+    <string name="time_remaining">Time Remaining</string>
+    <string name="status">Status</string>
+    <string name="current_logs">Current Logs</string>
+    <string name="today">Today</string>
+    <string name="i_certify_this_entries_are_true_n_and_correct">I certify this entries are true \n and correct.</string>
+    <string name="update">Update</string>
+    <string name="display_error_here">Display Error Here</string>
+    <string name="date">Date</string>
+    <string name="total_miles">Total Miles</string>
+    <string name="truck">Truck</string>
+    <string name="trailer_txt">Trailer</string>
+    <string name="carrier">Carrier</string>
+    <string name="signature">Signature</string>
+    <string name="m_office_address">M-Office Address</string>
+    <string name="remarks">Remarks</string>
+    <string name="total_hrs">Total HRS</string>
+    <string name="shipper_bol_commodity">Shipper/BOL/Commodity</string>
+    <string name="switch_status">Switch Status</string>
+    <string name="activity">Activity</string>
+    <string name="location">Location:</string>
+    <string name="email_address">Email Address</string>
+    <string name="notes">Notes:</string>
+    <string name="exemption">Exemption</string>
+    <string name="date_of_log_here">Date of Log Here</string>
+    <string name="date_enter_here">Date Enter Here</string>
+    <string name="recorded_date">Recorded Date:</string>
+    <string name="usdots">USDOT#</string>
+    <string name="driver_licence">Driver Licence:</string>
+    <string name="licence_state">Licence State:</string>
+    <string name="eld_id_">ELD ID:</string>
+    <string name="time_zone">Time Zone</string>
+    <string name="driver_name_">Driver Name:</string>
+    <string name="codrivername__">CoDriverName:</string>
+    <string name="eld_manufacturer">ELD Manufacturer:</string>
+    <string name="shipping_id">Shipping ID:</string>
+    <string name="data_ndiagnostics_nindicators">Data Diagnostics\nIndicators:</string>
+    <string name="_24_hr_start_time">24 HR Start Time:</string>
+    <string name="driver_id">Driver ID:</string>
+    <string name="co_driver_id">Co-Driver ID:</string>
+    <string name="tractor_id">Tractor ID:</string>
+    <string name="unided_driver_nrecord">UnIDed Driver Record:</string>
+    <string name="carrier_">Carrier:</string>
+    <string name="start_end_nodometer">Start/End Odometer:</string>
+    <string name="miles_today">Miles Today:</string>
+    <string name="vin">VIn:</string>
+    <string name="exempt_driver_nstatus">Exempt Driver Status:</string>
+    <string name="start_end_engine_nhrs">Start/End Engine HRS:</string>
+    <string name="current_status_">Current Location:</string>
+    <string name="file_comment">File Comment:</string>
+    <string name="print_date_">Print/Display Date:</string>
+    <string name="i_certify_this_entries_are_correct_and_true">I Certify this entries are correct and true.</string>
+    <string name="dot_inspection_mode__">Dot Inspection Mode</string>
+    <string name="dot_inspection">DOT Inspection Mode</string>
+    <string name="sampleText">Sample Text</string>
+    <string name="edit">Edit</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="action_settings">Settings</string>
+
+
+    <string name="data_blank">-</string>
+    <string name="title_section1">Monitor Data</string>
+    <string name="action_connect">Connect</string>
+
+    <string name="scanning">scanning for devices…</string>
+    <string name="select_device">select a device to connect</string>
+    <string name="none_paired">No devices have been paired</string>
+    <string name="none_found">No devices found</string>
+    <string name="title_paired_devices">Paired Devices</string>
+    <string name="title_other_devices">Other Available Devices</string>
+    <string name="button_scan">Scan for devices</string>
+    <string name="RPM">Engine RPM:</string>
+    <string name="EngineTemp">Engine Temp:</string>
+    <string name="OilPressure">Oil Pressure:</string>
+    <string name="Frames">CAN frames:</string>
+    <string name="Vin">VIN:</string>
+    <string name="Speed">Engine Speed:</string>
+    <string name="Trip">Engine Trip:</string>
+    <string name="Total_Distance">Total Vehicle Distance:</string>
+    <string name="Total_Engine_Hours">Total Engine Hours:</string>
+    <string name="Latitude">Latitude:</string>
+    <string name="Longitude">Longitude:</string>
+    <string name="Time">Time:</string>
+    <string name="spinner_title">Select Category</string>
+
+    <string name="string_pick_up_image">Click Anywhere to Pickup Image</string>
+
+    <string name="settings">Settings</string>
+    <string name="help">Help</string>
+    <string name="string_help_text"> The permission is missing.\n\nTo grant this permission click on Settings, then Permissions and turn the permission on.\n\nThen click back twice to return to the app</string>
+    <string name="quit">Exit App</string>
+    <string name="string_title_upload_progressbar_">Uploading.. Wait for a while...</string>
+    <string name="string_upload_success">File Uploaded Successfully..</string>
+    <string name="string_upload_fail">Something went wrong</string>
+    <string name="string_internet_connection_warning">Internet Connection not Available</string>
+    <string name="string_message_to_attach_file">First attach file to upload</string>
+    <string name="string_choose_image">Select Image to Upload</string>
+    <string name="string_unable_to_pick_image">Unable to Pickup Image</string>
+    <string name="string_unable_to_load_image">Unable to Load Image</string>
+    <string name="bluetooth_connected_status">Connected</string>
+    <string name="bluetooth_disconnected_status">Disconnected</string>
+
+    <string name="DriverID">Driver ID - </string>
+    <string name="Duration">Duration - </string>
+    <string name="start_time">Start Time - </string>
+    <string name="end_time">End Time - </string>
+    <string name="previous_status">Prev Status - </string>
+    <string name="new_status">New Status - </string>
+    <string name="Accept">Accept</string>
+    <string name="Decline">Decline</string>
+    <string name="empty_view_title_text">No Records Found</string>
+    <string name="error">No errors</string>
+
+    <string name="loginWithELD">Login with ELD</string>
+    <string name="loginWithoutLED">Login without ELD</string>
+
+
+    <!--Sync Adapter Details-->
+    <string name="content_tms_authority"><xliff:g>com.the_tms</xliff:g></string>
+    <string name="sync_ac_type"><xliff:g>the_tms.com</xliff:g></string>
+    <string name="enter_start_odometer">Enter start odometer</string>
+    <string name="enter_engine_hour">Enter Engine Hours</string>
+
+
+    <string name="state">State - </string>
+    <string name="city">City</string>
+    <string name="odometer">Odometer</string>
+    <string name="channel_name">The TMS</string>
+    <string name="channel_description">App is running…</string>
+    <string name="safety_official">Enter the Safety Official/Investigation Code Here</string>
+
+
+    <string-array name="tab_A">
+        <item>Item 1A</item>
+        <item>Item 1B</item>
+        <item>Item 1C</item>
+        <item>Item 1D</item>
+        <item>Item 1E</item>
+        <item>Item 1F</item>
+        <item>Item 1G</item>
+        <item>Item 1H</item>
+        <item>Item 1I</item>
+        <item>Item 1J</item>
+        <item>Item 1K</item>
+        <item>Item 1L</item>
+        <item>Item 1M</item>
+        <item>Item 1N</item>
+        <item>Item 1O</item>
+        <item>Item 1P</item>
+        <item>Item 1Q</item>
+        <item>Item 1R</item>
+        <item>Item 1S</item>
+        <item>Item 1T</item>
+    </string-array>
+
+    <string-array name="tab_B">
+        <item>Item 2A</item>
+        <item>Item 2B</item>
+        <item>Item 2C</item>
+        <item>Item 2D</item>
+        <item>Item 2E</item>
+        <item>Item 2F</item>
+        <item>Item 2G</item>
+        <item>Item 2H</item>
+        <item>Item 2I</item>
+        <item>Item 2J</item>
+        <item>Item 2K</item>
+        <item>Item 2L</item>
+        <item>Item 2M</item>
+        <item>Item 2N</item>
+        <item>Item 2O</item>
+        <item>Item 2P</item>
+        <item>Item 2Q</item>
+        <item>Item 2R</item>
+        <item>Item 2S</item>
+        <item>Item 2T</item>
+    </string-array>
+
+    <string-array name="tab_C">
+        <item>Item 3A</item>
+        <item>Item 3B</item>
+        <item>Item 3C</item>
+        <item>Item 3D</item>
+        <item>Item 3E</item>
+        <item>Item 3F</item>
+        <item>Item 3G</item>
+        <item>Item 3H</item>
+        <item>Item 3I</item>
+        <item>Item 3J</item>
+        <item>Item 3K</item>
+        <item>Item 3L</item>
+        <item>Item 3M</item>
+        <item>Item 3N</item>
+        <item>Item 3O</item>
+        <item>Item 3P</item>
+        <item>Item 3Q</item>
+        <item>Item 3R</item>
+        <item>Item 3S</item>
+        <item>Item 3T</item>
+    </string-array>
+
+</resources>

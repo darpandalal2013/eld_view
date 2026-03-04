@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/common_10_dp"
+            android:orientation="vertical"
+            android:paddingBottom="@dimen/activity_horizontal_margin"
+            android:paddingEnd="@dimen/activity_horizontal_margin"
+            android:paddingLeft="@dimen/activity_horizontal_margin"
+            android:paddingRight="@dimen/activity_horizontal_margin"
+            android:paddingStart="@dimen/activity_horizontal_margin">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/edtErrorDate"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Date -"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/edtStartTime"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Start Time -"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/edtTruck"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Truck -"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/edtTrailer"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Trailer -"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/edtCoDriver"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint=" Co-Driver -"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/edtCarrier"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Carrier -"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/edtMOfficeAddress"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="M-Office-Address -"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/edtTotalMiles"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Total Miles -"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/edtTotalHrs"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Total Hours -"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/tripId"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:digits="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 "
+                android:hint="Trip# - "
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomEditText
+                android:id="@+id/edtRemarks"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:digits="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 "
+                android:hint="Remarks - "
+                app:font_type_face="regular" />
+
+            <ImageView
+                android:id="@+id/edtSignature"
+                style="@style/DriverDetailsViewStyle"
+                android:layout_width="match_parent"
+                android:layout_height="140dp" />
+            <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                android:id="@+id/rlUpdateAndCancelButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:orientation="vertical">
+
+                <com.the_tms.ui.custom.CustomTextView
+                    android:id="@+id/txtUpdateFormAndManner"
+                    style="@style/AppThemeButtonStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentStart="true"
+                    android:layout_marginTop="@dimen/activity_horizontal_margin"
+                    android:text="@string/update"
+                    app:font_type_face="regular" />
+
+
+                <com.the_tms.ui.custom.CustomTextView
+                    android:id="@+id/signLogTv"
+                    style="@style/AppThemeButtonStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginTop="@dimen/activity_horizontal_margin"
+                    android:text="Sign this log"
+                    app:font_type_face="regular" />
+
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <com.victor.loading.rotate.RotateLoading
+        android:id="@+id/rotateLoading"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        app:loading_width="5dp"
+        app:loading_color="#60CA222C"
+        android:layout_centerInParent="true"/>
+
+</RelativeLayout>

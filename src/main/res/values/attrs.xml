@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <declare-styleable name="CircleImageView">
+        <attr name="civ_border_width" format="dimension" />
+        <attr name="civ_border_color" format="color" />
+        <attr name="civ_border_overlay" format="boolean" />
+        <attr name="civ_fill_color" format="color" />
+    </declare-styleable>
+
+    <bool name="isTablet">false</bool>
+
+    <declare-styleable name="CustomTextView">
+        <attr name="font_type_face" format="enum">
+            <!--  <enum name="digit" value="digits" />
+
+              <enum name="regular" value="MyriadPro_Regular.otf" />
+              <enum name="regular_bold" value="MyriadPro_Bold.otf" />
+              <enum name="regular_italic" value="MyriadPro_It.otf" />
+              <enum name="regular_bold_italic" value="MyriadPro_BoldIt.otf" />
+
+              <enum name="arbic_regular" value="MyriadArabic_Regular.otf" />
+              <enum name="arbic_bold" value="MyriadArabic_Bold.otf" />
+              <enum name="arbic_italic" value="MyriadArabic_It.otf" />
+              <enum name="arbic_bold_italic" value="MyriadArabic_BoldIt.otf" />
+              <enum name="hybrew_regular" value="MyriadHebrew_Regular.otf" />
+              <enum name="hybrew_bold" value="MyriadHebrew_Bold.otf" />
+              <enum name="hybrew_italic" value="MyriadHebrew_It.otf" />
+              <enum name="hybrew_bold_italic" value="MyriadHebrew_BoldIt.otf" />-->
+            <enum name="digit" value="0" />
+            <enum name="regular" value="1" />
+            <enum name="regular_bold" value="2" />
+            <enum name="regular_italic" value="3" />
+            <enum name="regular_bold_italic" value="4" />
+            <enum name="arbic_regular" value="5" />
+            <enum name="arbic_bold" value="6" />
+            <enum name="arbic_italic" value="7" />
+            <enum name="arbic_bold_italic" value="8" />
+            <enum name="hybrew_regular" value="9" />
+            <enum name="hybrew_bold" value="10" />
+            <enum name="hybrew_italic" value="11" />
+            <enum name="hybrew_bold_italic" value="12" />
+        </attr>
+    </declare-styleable>
+
+</resources>

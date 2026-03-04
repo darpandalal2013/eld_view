@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/helpImage"
+        android:layout_centerHorizontal="true"
+        android:layout_marginLeft="@dimen/common_20_dp"
+        android:layout_marginRight="@dimen/common_20_dp"
+        android:text="Your mobile's GPS is switched off, please tap on the button below to switch it on"
+        android:textSize="@dimen/common_20_dp"
+        android:layout_marginBottom="@dimen/common_10_dp" />
+
+    <ImageView
+        android:id="@+id/helpImage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:background="@drawable/hint"/>
+
+    <Button
+        android:id="@+id/setTimeButton"
+        android:layout_width="190dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/helpImage"
+        android:layout_centerHorizontal="true"
+        android:text="Tap here to turn on GPS"
+        android:textColor="@color/white"
+        android:textAllCaps="false"
+        android:textSize="15sp"
+        android:layout_marginTop="@dimen/common_10_dp"
+        android:background="@color/md_material_blue_800"/>
+
+</RelativeLayout>

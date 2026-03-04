@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/llLogs"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="@dimen/common_5_dp"
+    android:layout_marginLeft="@dimen/common_5_dp"
+    android:layout_marginRight="@dimen/common_5_dp"
+    android:layout_marginStart="@dimen/common_5_dp"
+    android:layout_marginTop="@dimen/common_5_dp"
+    android:orientation="vertical">
+
+    <com.the_tms.ui.custom.CustomCheckBox
+        android:id="@+id/txtCbDataOfLog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:button="@drawable/bg_check_box_sqare"
+        android:padding="@dimen/common_10_dp"
+        android:text="THU 02/01/2016"
+        android:textSize="@dimen/h3"
+        android:textStyle="bold"
+        app:font_type_face="regular_bold"
+        android:visibility="gone"/>
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/txtDateOfLogLocation"
+        style="@style/AppTextLabelStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/common_40_dp"
+        android:layout_marginStart="@dimen/common_40_dp"
+        android:text="Location"
+        android:textSize="@dimen/h5"
+        app:font_type_face="regular" />
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/txtDateOfLogActivity"
+        style="@style/AppTextLabelStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/common_40_dp"
+        android:layout_marginStart="@dimen/common_40_dp"
+        android:text="Activity"
+        android:textSize="@dimen/h5"
+        app:font_type_face="regular" />
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/txtErrors"
+        style="@style/AppTextLabelStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/common_40_dp"
+        android:layout_marginStart="@dimen/common_40_dp"
+        android:text="Activity"
+        android:textSize="@dimen/h5"
+        app:font_type_face="regular" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:layout_marginTop="@dimen/common_5_dp"
+        android:background="@color/gray" />
+</LinearLayout>

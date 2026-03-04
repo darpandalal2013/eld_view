@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:scrollbars="none"
+        android:id="@+id/mScrollview"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:paddingBottom="@dimen/activity_horizontal_margin"
+            android:paddingEnd="@dimen/activity_horizontal_margin"
+            android:paddingLeft="@dimen/activity_horizontal_margin"
+            android:paddingRight="@dimen/activity_horizontal_margin"
+            android:paddingStart="@dimen/activity_horizontal_margin"
+            android:paddingTop="@dimen/common_10_dp">
+
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/helpLineNumberTxt"
+                android:textColor="@color/red"
+                android:text="Call 331-472-8459 for assistance 24x7"
+                android:layout_marginTop="-3dp"
+                android:textSize="15sp"
+                android:layout_centerHorizontal="true"
+                android:gravity="center"
+                android:layout_gravity="center"/>
+
+            <RelativeLayout
+                android:id="@+id/rlStatus"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/common_100_dp"
+                android:layout_below="@+id/helpLineNumberTxt"
+                android:layout_marginTop="7dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:layout_toLeftOf="@+id/viewDividerStatus"
+                    android:layout_toStartOf="@+id/viewDividerStatus"
+                    android:orientation="vertical">
+
+                    <com.the_tms.ui.custom.CustomTextView
+                        android:id="@+id/txtDriverShift"
+                        style="@style/digitalTextStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:textSize="50dp"
+                        android:text="00:00"
+                        app:font_type_face="digit" />
+
+                    <com.the_tms.ui.custom.CustomTextView
+                        style="@style/AppTextLabelStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="@string/shift"
+                        android:textSize="@dimen/h3"
+                        app:font_type_face="regular" />
+                </LinearLayout>
+
+                <View
+                    android:id="@+id/viewDividerStatus"
+                    android:layout_width="0.5dp"
+                    android:layout_height="55dp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="@dimen/common_5_dp"
+                    android:background="@color/black" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@id/viewDividerStatus"
+                    android:layout_toRightOf="@id/viewDividerStatus"
+                    android:orientation="vertical">
+
+                    <com.the_tms.ui.custom.CustomTextView
+                        android:id="@+id/txtDriving"
+                        style="@style/digitalTextStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:textSize="50dp"
+                        android:text="00:00"
+                        app:font_type_face="digit" />
+
+                    <com.the_tms.ui.custom.CustomTextView
+                        style="@style/AppTextLabelStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="@string/driving"
+                        android:textSize="@dimen/h3"
+                        app:font_type_face="regular" />
+                </LinearLayout>
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/rlStatus1"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/common_100_dp"
+                android:layout_below="@id/rlStatus"
+                android:layout_marginTop="@dimen/common_10_dp">
+
+
+                <LinearLayout
+                    android:id="@+id/linearLayout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:layout_toLeftOf="@+id/viewDividerStatus1"
+                    android:layout_toStartOf="@+id/viewDividerStatus1"
+                    android:orientation="vertical">
+
+                    <com.the_tms.ui.custom.CustomTextView
+                        android:id="@+id/txtCycleStatus"
+                        style="@style/digitalTextStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="50dp"
+                        android:layout_marginTop="@dimen/common_10_dp"
+                        android:gravity="center"
+                        android:text="00:00"
+                        app:font_type_face="digit" />
+
+                    <com.the_tms.ui.custom.CustomTextView
+                        android:id="@+id/txtLabelCycle"
+                        style="@style/AppTextLabelStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/txtCycleStatus"
+                        android:layout_marginTop="@dimen/common_5_dp"
+                        android:gravity="center"
+                        android:text="@string/cycle"
+                        android:textSize="@dimen/h3"
+                        app:font_type_face="regular" />
+
+                </LinearLayout>
+
+                <View
+                    android:id="@+id/viewDividerStatus1"
+                    android:layout_width="0.5dp"
+                    android:layout_height="55dp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="@dimen/common_5_dp"
+                    android:background="@color/black" />
+
+
+                <LinearLayout
+                    android:id="@+id/linearLayout2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@id/viewDividerStatus1"
+                    android:layout_toRightOf="@id/viewDividerStatus1"
+                    android:orientation="vertical"
+                    android:layout_alignParentRight="true"
+                    android:layout_alignParentEnd="true">
+
+                    <com.the_tms.ui.custom.CustomTextView
+                        android:id="@+id/txtBreakStatus"
+                        style="@style/digitalTextStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="50dp"
+                        android:layout_marginTop="@dimen/common_10_dp"
+                        android:gravity="center"
+                        android:text="N/A"
+                        app:font_type_face="digit" />
+
+                    <com.the_tms.ui.custom.CustomTextView
+                        android:id="@+id/txtBreakStatusLabel"
+                        style="@style/AppTextLabelStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/txtCycleStatus"
+                        android:layout_marginTop="@dimen/common_5_dp"
+                        android:gravity="center"
+                        android:text="30 Mins. Break"
+                        android:textSize="@dimen/h3"
+                        app:font_type_face="regular" />
+
+                </LinearLayout>
+
+            </RelativeLayout>
+
+
+
+
+
+
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/driver_status_title"
+                android:textSize="13sp"
+                android:layout_below="@+id/rlStatus1"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/common_3_dp"/>
+
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelCurrentStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/common_40_dp"
+                android:layout_below="@id/rlStatus1"
+                android:layout_marginTop="@dimen/common_25_dp"
+                android:paddingRight="@dimen/common_10_dp"
+                android:paddingLeft="@dimen/common_10_dp"
+                android:gravity="center"
+                android:text="@string/off_duty"
+                android:layout_centerHorizontal="true"
+                android:textColor="@color/black"
+                android:textSize="24dp"
+                app:font_type_face="regular"
+                style="@style/OutLineButtonStyle" />
+
+
+            <TextView
+                android:id="@+id/locationtextview"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/red"
+                android:layout_below="@+id/txtLabelCurrentStatus"
+                android:gravity="center"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/common_10_dp"
+                android:text="--"
+                android:visibility="gone"/>
+
+
+            <View
+                android:id="@+id/viewDividerSecond"
+                android:layout_width="match_parent"
+                android:layout_height="0.5dp"
+                android:layout_below="@id/locationtextview"
+                android:layout_marginTop="@dimen/common_10_dp"
+                android:background="@color/black" />
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/breakTimerRelative"
+                android:visibility="visible"
+                android:layout_marginTop="@dimen/common_20_dp"
+                android:layout_marginLeft="@dimen/common_30_dp"
+                android:layout_marginRight="@dimen/common_30_dp"
+                android:layout_below="@id/viewDividerSecond"
+                android:padding="@dimen/common_1_dp">
+
+
+
+                <LinearLayout
+                    android:id="@+id/linearLayoutBreak"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:weightSum="3"
+                    >
+                    <ImageView
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="center"
+                        android:background="@drawable/ic_timer_black_24dp"
+                        android:layout_weight="0.3"/>
+
+                    <com.the_tms.ui.custom.CustomTextView
+                        android:id="@+id/txtResetBreakStatus"
+                        style="@style/digitalTextStyle"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:textSize="25dp"
+                        android:layout_weight="1.3"
+                        android:gravity="center"
+                        android:text="00:00:00"
+                        app:font_type_face="digit" />
+
+                    <com.the_tms.ui.custom.CustomTextView
+                        android:id="@+id/txtBreakResetLable"
+                        style="@style/CommonTextViewStyle2"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1.5"
+                        android:gravity="left"
+                        android:text="30 Mins. Break"
+                        android:textSize="15sp"
+                        app:font_type_face="regular" />
+
+                </LinearLayout>
+
+
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/common_100_dp"
+                android:id="@+id/errorRelativeLayout"
+                android:visibility="gone"
+                android:layout_marginTop="@dimen/common_20_dp"
+                android:layout_marginLeft="@dimen/common_30_dp"
+                android:layout_marginRight="@dimen/common_30_dp"
+                android:background="@drawable/bg_rectangle"
+                android:layout_below="@id/breakTimerRelative"
+                android:padding="@dimen/common_1_dp">
+
+
+
+                <ListView
+                    android:id="@+id/rvDashBoardErrorList"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scrollbarSize="@dimen/common_5_dp"
+                    android:smoothScrollbar="true"
+                    android:scrollbarThumbVertical="@color/red"
+                    android:scrollbars="vertical" />
+
+            </RelativeLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/errorRelativeLayout"
+                android:layout_marginEnd="@dimen/common_30_dp"
+                android:layout_marginLeft="@dimen/common_30_dp"
+                android:layout_marginRight="@dimen/common_30_dp"
+                android:layout_marginStart="@dimen/common_30_dp"
+                android:layout_marginTop="@dimen/common_20_dp"
+                android:orientation="vertical">
+
+                <com.the_tms.ui.custom.CustomTextView
+                    android:id="@+id/txtViewLogs"
+                    style="@style/GrayThemeButtonStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/common_10_dp"
+                    android:text="@string/view_logs"
+                    app:font_type_face="regular" />
+
+                <com.the_tms.ui.custom.CustomTextView
+                    android:id="@+id/txtVehicleInspection"
+                    style="@style/GrayThemeButtonStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/common_10_dp"
+                    android:text="@string/vehicle_inspection_dvir"
+                    app:font_type_face="regular" />
+
+                <com.the_tms.ui.custom.CustomTextView
+                    android:id="@+id/txtEnterException"
+                    style="@style/GrayThemeButtonStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/common_10_dp"
+                    android:text="@string/enter_exception"
+                    app:font_type_face="regular" />
+
+                <com.the_tms.ui.custom.CustomTextView
+                    android:id="@+id/txtChangeStatus"
+                    style="@style/GrayThemeButtonStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/common_10_dp"
+                    android:text="@string/change_status"
+                    app:font_type_face="regular"
+                    android:visibility="gone"/>
+
+                <com.the_tms.ui.custom.CustomTextView
+                    android:id="@+id/txtDotInspection"
+                    style="@style/GrayThemeButtonStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/common_10_dp"
+                    android:text="@string/dot_inspection_mode"
+                    app:font_type_face="regular" />
+
+
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/startShift"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Start shift"
+                android:layout_centerVertical="true"
+                android:visibility="gone"/>
+
+            <TextView
+                android:id="@+id/stopShift"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="delete"
+                android:layout_centerVertical="true"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:visibility="gone"/>
+
+            <com.victor.loading.rotate.RotateLoading
+                android:id="@+id/rotateLoading"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                app:loading_width="5dp"
+                app:loading_color="#60CA222C"
+                android:layout_centerInParent="true"/>
+        </RelativeLayout>
+
+
+
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/banner"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/red"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:text="Bluetooth Disconnected, Tap here to reconnect"/>
+
+
+
+
+
+</RelativeLayout>

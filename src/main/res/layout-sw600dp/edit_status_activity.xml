@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/activity_horizontal_margin">
+
+            <ImageView
+                android:id="@+id/time_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/time_label"
+                android:layout_marginStart="41dp"
+                android:layout_marginEnd="10dp"/>
+
+            <RelativeLayout
+                android:id="@+id/graphViewContainer"
+                android:layout_width="match_parent"
+                android:layout_height="130dp"
+                android:layout_below="@+id/time_label"
+                android:layout_marginTop="-15dp">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="76dp"
+                    android:layout_marginStart="46dp"
+                    android:layout_marginTop="@dimen/common_15_dp"
+                    android:layout_marginEnd="@dimen/common_15_dp"
+                    android:background="@drawable/graph_bg"/>
+
+                <com.github.mikephil.charting.charts.LineChart
+                    android:id="@+id/chart1"
+                    android:layout_width="match_parent"
+                    android:layout_height="130dp"/>
+
+            </RelativeLayout>
+
+            <com.github.paolorotolo.expandableheightlistview.ExpandableHeightListView
+                android:id="@+id/expandable_listView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/graphViewContainer"/>
+
+        </RelativeLayout>
+    </ScrollView>
+
+
+</RelativeLayout>

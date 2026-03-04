@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="@dimen/activity_horizontal_margin"
+        android:layout_centerInParent="true">
+
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Exemptions"
+            android:textSize="28sp"
+            android:textColor="@color/black"/>
+
+        <CheckBox
+            android:id="@+id/emergency"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Emergency"
+            android:textColor="@color/red"
+            android:textSize="20sp"
+            android:paddingLeft="@dimen/common_5_dp"
+            android:paddingStart="@dimen/common_5_dp"
+            android:paddingRight="@dimen/common_5_dp"
+            android:paddingEnd="@dimen/common_5_dp"/>
+
+        <CheckBox
+            android:id="@+id/adverseCondition"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Adverse Conditions"
+            android:textColor="@color/red"
+            android:textSize="20sp"
+            android:paddingLeft="@dimen/common_5_dp"
+            android:paddingStart="@dimen/common_5_dp"
+            android:paddingRight="@dimen/common_5_dp"
+            android:paddingEnd="@dimen/common_5_dp"/>
+
+        <CheckBox
+            android:id="@+id/hundredMileRadius"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="100 Mile Radius"
+            android:textColor="@color/red"
+            android:textSize="20sp"
+            android:paddingLeft="@dimen/common_5_dp"
+            android:paddingStart="@dimen/common_5_dp"
+            android:paddingRight="@dimen/common_5_dp"
+            android:paddingEnd="@dimen/common_5_dp"/>
+
+        <CheckBox
+            android:id="@+id/haulException"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="16 Hour Short Haul Exemption"
+            android:textColor="@color/red"
+            android:textSize="20sp"
+            android:paddingLeft="@dimen/common_5_dp"
+            android:paddingStart="@dimen/common_5_dp"
+            android:paddingRight="@dimen/common_5_dp"
+            android:paddingEnd="@dimen/common_5_dp"/>
+
+        <CheckBox
+            android:id="@+id/agriculturalExemption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Agricultural Exemption"
+            android:textColor="@color/red"
+            android:textSize="20sp"
+            android:paddingLeft="@dimen/common_5_dp"
+            android:paddingStart="@dimen/common_5_dp"
+            android:paddingRight="@dimen/common_5_dp"
+            android:paddingEnd="@dimen/common_5_dp"/>
+
+
+
+        <com.the_tms.ui.custom.CustomTextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/common_20_dp"
+            android:text="@string/notes"
+            android:textColor="@color/black"
+            android:textSize="@dimen/h4"
+            app:font_type_face="regular" />
+
+        <com.the_tms.ui.custom.CustomEditText
+            android:id="@+id/edtExemptionNotes"
+            style="@style/EditTextLoginStyle"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/common_100_dp"
+            android:background="@drawable/bg_rectangle"
+            android:textSize="@dimen/h4"
+            app:font_type_face="regular" />
+
+        <include layout="@layout/layout_update_and_cancel_button" />
+
+    </LinearLayout>
+
+</RelativeLayout>
+

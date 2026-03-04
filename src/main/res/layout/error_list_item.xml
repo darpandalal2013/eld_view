@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.the_tms.ui.custom.CustomTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/tv_error_dash"
+    style="@style/AppTextLabelStyle"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/common_10_dp"
+    android:layout_marginStart="@dimen/common_10_dp"
+    android:layout_marginTop="@dimen/common_10_dp"
+    android:drawableLeft="@drawable/ic_error_black_24dp"
+    android:drawablePadding="@dimen/common_10_dp"
+    android:gravity="center_vertical"
+    android:paddingLeft="@dimen/common_10_dp"
+    android:text="@string/error"
+    android:textSize="@dimen/h5"
+    app:font_type_face="regular" />
+

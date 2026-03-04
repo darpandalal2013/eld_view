@@ -1,0 +1,827 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelRecordedDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/recorded_date"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtRecordedDate"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="dd/mm/yyyy"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelUSDOTS"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/usdots"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtUSDOTS"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelUSDOTS"
+                android:layout_toRightOf="@id/txtLabelUSDOTS"
+                android:text="5522668"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelDriverLicence"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/driver_licence"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtDriverLicence"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelDriverLicence"
+                android:layout_toRightOf="@id/txtLabelDriverLicence"
+                android:text="0123456789"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelLicenceState"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/licence_state"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLicenceState"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelLicenceState"
+                android:layout_toRightOf="@id/txtLabelLicenceState"
+                android:text="IN"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelELDID"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/eld_id_"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtELDID"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelELDID"
+                android:layout_toRightOf="@id/txtLabelELDID"
+                android:text="843218253"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelTrailerID"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="Trailer ID:"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtTrailerID"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelTrailerID"
+                android:layout_toRightOf="@id/txtLabelTrailerID"
+                android:text="00-55-880"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelTimeZone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/time_zone"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtTimeZone"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelTimeZone"
+                android:layout_toRightOf="@id/txtLabelTimeZone"
+                android:text="Mumbai"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelDriverName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/driver_name_"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtDriverName"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelDriverName"
+                android:layout_toRightOf="@id/txtLabelDriverName"
+                android:text="John Cuttler"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelCoDriverName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/codrivername__"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtCoDriverName"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelCoDriverName"
+                android:layout_toRightOf="@id/txtLabelCoDriverName"
+                android:text="Will Smith"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelELDManufaturer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/eld_manufacturer"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtELDManufacturer"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelELDManufaturer"
+                android:layout_toRightOf="@id/txtLabelELDManufaturer"
+                android:text="Ttms, Inc"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelShippingID"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/shipping_id"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtShippingID"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelShippingID"
+                android:layout_toRightOf="@id/txtLabelShippingID"
+                android:text="AAS88555"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelDDI"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/data_ndiagnostics_nindicators"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtDDI"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelDDI"
+                android:layout_toRightOf="@id/txtLabelDDI"
+                android:text="01"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelStartTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/_24_hr_start_time"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtStartTime"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelStartTime"
+                android:layout_toRightOf="@id/txtLabelStartTime"
+                android:text="6 AM"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelDriverID"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/driver_id"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtDriverId"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelDriverID"
+                android:layout_toRightOf="@id/txtLabelDriverID"
+                android:text="AAS88555"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:orientation="horizontal">
+
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelCoDriverID"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/co_driver_id"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtCoDriverID"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelCoDriverID"
+                android:layout_toRightOf="@id/txtLabelCoDriverID"
+                android:text="David Diction"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelTractorID"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/tractor_id"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtTractorID"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelTractorID"
+                android:layout_toRightOf="@id/txtLabelTractorID"
+                android:text="8855"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelUnIDDriver"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/unided_driver_nrecord"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtUnIDDriver"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelUnIDDriver"
+                android:layout_toRightOf="@id/txtLabelUnIDDriver"
+                android:text="None"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelELDMalfunction"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="ELD Malfunction"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtEldMalfunction"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelELDMalfunction"
+                android:layout_toRightOf="@id/txtLabelELDMalfunction"
+                android:text="No"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelCarrier"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/carrier_"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtCarrier"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelCarrier"
+                android:layout_toRightOf="@id/txtLabelCarrier"
+                android:text="Maruti"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelStartEndOdoMeter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/start_end_nodometer"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtOdoMeter"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelStartEndOdoMeter"
+                android:layout_toRightOf="@id/txtLabelStartEndOdoMeter"
+                android:text="Start"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelMilesToDay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/miles_today"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtMilesToday"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelMilesToDay"
+                android:layout_toRightOf="@id/txtLabelMilesToDay"
+                android:text="50 Mile"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelVIN"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/vin"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtVIN"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelVIN"
+                android:layout_toRightOf="@id/txtLabelVIN"
+                android:text="88798"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelDriverStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/exempt_driver_nstatus"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtDriverStatus"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelDriverStatus"
+                android:layout_toRightOf="@id/txtLabelDriverStatus"
+                android:text="None"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelEngineHRS"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/start_end_engine_nhrs"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtEngineHRS"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelEngineHRS"
+                android:layout_toRightOf="@id/txtLabelEngineHRS"
+                android:text="850149 HRS"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelCurrentLocation"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/current_status_"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtCurrentStatus"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelCurrentLocation"
+                android:layout_toRightOf="@id/txtLabelCurrentLocation"
+                android:text="Andheri"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelFileComment"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/file_comment"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtFileComment"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelFileComment"
+                android:layout_toRightOf="@id/txtLabelFileComment"
+                android:text="No"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtLabelPrintDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/common_5_dp"
+                android:text="@string/print_date_"
+                app:font_type_face="regular" />
+
+            <com.the_tms.ui.custom.CustomTextView
+                android:id="@+id/txtPrintDate"
+                style="@style/AppTextLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/txtLabelPrintDate"
+                android:layout_toRightOf="@id/txtLabelPrintDate"
+                android:text="dd/mm/yyyy"
+                app:font_type_face="regular" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

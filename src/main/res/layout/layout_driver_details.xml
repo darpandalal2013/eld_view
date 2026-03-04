@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rlDriverDetails"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/txtLabelDriver"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawableLeft="@drawable/ic_driver_another"
+        android:drawablePadding="@dimen/common_5_dp"
+        android:drawableStart="@drawable/ic_driver_another"
+        android:gravity="center_vertical"
+        android:text="@string/driver_"
+        android:textColor="@color/black"
+        android:textSize="@dimen/h3"
+        app:font_type_face="regular" />
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/txtDriverStatusName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@id/txtLabelDriver"
+        android:layout_alignTop="@id/txtLabelDriver"
+        android:layout_marginLeft="@dimen/common_10_dp"
+        android:layout_marginStart="@dimen/common_10_dp"
+        android:layout_toEndOf="@id/txtLabelDriver"
+        android:layout_toRightOf="@id/txtLabelDriver"
+        android:gravity="center_vertical"
+        android:text="John"
+        android:textSize="@dimen/h3"
+        app:font_type_face="regular" />
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/txtLabelTruck"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtLabelDriver"
+        android:layout_marginTop="@dimen/common_5_dp"
+        android:drawableLeft="@drawable/ic_truck"
+        android:drawablePadding="@dimen/common_5_dp"
+        android:drawableStart="@drawable/ic_truck"
+        android:gravity="center_vertical"
+        android:text="@string/truck_"
+        android:textColor="@color/black"
+        android:textSize="@dimen/h3"
+        app:font_type_face="regular" />
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/txtDriverStatusTruck"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@id/txtLabelTruck"
+        android:layout_alignTop="@id/txtLabelTruck"
+        android:layout_below="@id/txtLabelDriver"
+        android:layout_marginLeft="@dimen/common_10_dp"
+        android:layout_marginStart="@dimen/common_10_dp"
+        android:layout_toEndOf="@id/txtLabelTruck"
+        android:layout_toRightOf="@id/txtLabelTruck"
+        android:gravity="center_vertical"
+        android:text="985624"
+        android:textSize="@dimen/h3"
+        app:font_type_face="regular" />
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/txtLabelTrailer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtLabelTruck"
+        android:layout_marginTop="@dimen/common_5_dp"
+        android:drawableLeft="@drawable/ic_trailer"
+        android:drawablePadding="@dimen/common_5_dp"
+        android:drawableStart="@drawable/ic_trailer"
+        android:gravity="center"
+        android:text="@string/trailer_"
+        android:textColor="@color/black"
+        android:textSize="@dimen/h3"
+        app:font_type_face="regular" />
+
+    <com.the_tms.ui.custom.CustomTextView
+        android:id="@+id/txtDriverStatusTrailer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@id/txtLabelTrailer"
+        android:layout_alignTop="@id/txtLabelTrailer"
+        android:layout_below="@id/txtLabelTruck"
+        android:layout_marginLeft="@dimen/common_10_dp"
+        android:layout_marginStart="@dimen/common_10_dp"
+        android:layout_toEndOf="@id/txtLabelTrailer"
+        android:layout_toRightOf="@id/txtLabelTrailer"
+        android:gravity="center_vertical"
+        android:text="007675"
+        android:textSize="@dimen/h3"
+        app:font_type_face="regular" />
+
+
+</RelativeLayout>
